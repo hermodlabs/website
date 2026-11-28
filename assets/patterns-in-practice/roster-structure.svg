@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1120" viewBox="0 0 960 1120" role="img" aria-labelledby="roster-structure-title roster-structure-desc" data-ontology-template="complete-a-commitment" data-ontology-version="1" data-ontology-domain="roster">
+  <title id="roster-structure-title">Restaurant: the shared structure, specialized</title>
+  <desc id="roster-structure-desc">Both examples specialize the same complete-a-commitment version 1 decision structure. A requirement is implemented by a check that evaluates a complete option. The option contains activities or assignments. Each requires a qualification scope, occupies an interval, and is assigned to a resource. The resource has qualifications that cover that scope and availability that covers the interval. Illustrated option: Bring in Rowan. Generic classes and arrows remain identical across domains; the terms, example facts, native checks and domain additions specialize them. This conceptual illustration explains the supplied options; it does not generate schedules.</desc>
+  <defs><marker id="roster-ontology-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#177681"/></marker></defs>
+  <rect width="960" height="1120" rx="16" fill="#f6f5f8"/>
+  <g font-family="Arial,Helvetica,sans-serif" fill="#193743">
+    <text x="28" y="43" font-size="30" font-weight="700" fill="#193743" text-anchor="start"><tspan x="28" dy="0">Restaurant: the shared structure, specialized</tspan></text>
+    <text x="28" y="78" font-size="21" font-weight="700" fill="#7850c2" text-anchor="start"><tspan x="28" dy="0">Shared core: complete-a-commitment @1</tspan></text>
+    <text x="28" y="110" font-size="19" font-weight="400" fill="#48616d" text-anchor="start"><tspan x="28" dy="0">Illustrated option: Bring in Rowan</tspan></text>
+    <text x="28" y="139" font-size="17" font-weight="400" fill="#48616d" text-anchor="start"><tspan x="28" dy="0">Core class → domain term → example fact</tspan></text>
+    <g><path data-ontology-relation="requirement-check" data-from="requirement" data-to="check" d="M258 261H365" fill="none" stroke="#177681" stroke-width="2" marker-end="url(#roster-ontology-arrow)"/>
+      <path data-ontology-relation="check-option" data-from="check" data-to="option" d="M595 261H702" fill="none" stroke="#177681" stroke-width="2" marker-end="url(#roster-ontology-arrow)"/>
+      <path data-ontology-relation="option-activity" data-from="option" data-to="activity" d="M817 320V369H480V418" fill="none" stroke="#177681" stroke-width="2" marker-end="url(#roster-ontology-arrow)"/>
+      <path data-ontology-relation="activity-scope" data-from="activity" data-to="scope" d="M365 513H258" fill="none" stroke="#177681" stroke-width="2" marker-end="url(#roster-ontology-arrow)"/>
+      <path data-ontology-relation="activity-interval" data-from="activity" data-to="interval" d="M595 513H702" fill="none" stroke="#177681" stroke-width="2" marker-end="url(#roster-ontology-arrow)"/>
+      <path data-ontology-relation="activity-resource" data-from="activity" data-to="resource" d="M480 572V670" fill="none" stroke="#177681" stroke-width="2" marker-end="url(#roster-ontology-arrow)"/>
+      <path data-ontology-relation="resource-qualification" data-from="resource" data-to="qualification" d="M365 765H258" fill="none" stroke="#177681" stroke-width="2" marker-end="url(#roster-ontology-arrow)"/>
+      <path data-ontology-relation="qualification-scope" data-from="qualification" data-to="scope" d="M143 670V572" fill="none" stroke="#177681" stroke-width="2" marker-end="url(#roster-ontology-arrow)"/>
+      <path data-ontology-relation="resource-availability" data-from="resource" data-to="availability" d="M595 765H702" fill="none" stroke="#177681" stroke-width="2" marker-end="url(#roster-ontology-arrow)"/>
+      <path data-ontology-relation="availability-interval" data-from="availability" data-to="interval" d="M817 670V572" fill="none" stroke="#177681" stroke-width="2" marker-end="url(#roster-ontology-arrow)"/></g>
+    <g data-ontology-class="requirement">
+      <rect x="28" y="166" width="230" height="154" rx="9" fill="#fff" stroke="#d3dfe5" stroke-width="1.5"/>
+      <text x="44" y="194" font-size="20" font-weight="700" fill="#7850c2" text-anchor="start"><tspan x="44" dy="0">Requirement</tspan></text>
+      <text x="44" y="225" font-size="19" font-weight="700" fill="#193743" text-anchor="start"><tspan x="44" dy="0">Roster requirements</tspan></text>
+      <text x="44" y="250" font-size="17" font-weight="400" fill="#48616d" text-anchor="start"><tspan x="44" dy="0">Eight mandatory rows</tspan></text>
+    </g>
+    <g data-ontology-class="check">
+      <rect x="365" y="166" width="230" height="154" rx="9" fill="#fff" stroke="#d3dfe5" stroke-width="1.5"/>
+      <text x="381" y="194" font-size="20" font-weight="700" fill="#7850c2" text-anchor="start"><tspan x="381" dy="0">Constraint / check</tspan></text>
+      <text x="381" y="225" font-size="19" font-weight="700" fill="#193743" text-anchor="start"><tspan x="381" dy="0">Predicate / capacity </tspan><tspan x="381" dy="23">check</tspan></text>
+      <text x="381" y="273" font-size="17" font-weight="400" fill="#48616d" text-anchor="start"><tspan x="381" dy="0">Reads the complete </tspan><tspan x="381" dy="20">option</tspan></text>
+    </g>
+    <g data-ontology-class="option">
+      <rect x="702" y="166" width="230" height="154" rx="9" fill="#fff" stroke="#7850c2" stroke-width="1.5"/>
+      <text x="718" y="194" font-size="20" font-weight="700" fill="#7850c2" text-anchor="start"><tspan x="718" dy="0">Complete option</tspan></text>
+      <text x="718" y="225" font-size="19" font-weight="700" fill="#193743" text-anchor="start"><tspan x="718" dy="0">Complete roster </tspan><tspan x="718" dy="23">repair</tspan></text>
+      <text x="718" y="273" font-size="17" font-weight="400" fill="#48616d" text-anchor="start"><tspan x="718" dy="0">Bring in Rowan</tspan></text>
+    </g>
+    <g data-ontology-class="scope">
+      <rect x="28" y="418" width="230" height="154" rx="9" fill="#fff" stroke="#d3dfe5" stroke-width="1.5"/>
+      <text x="44" y="446" font-size="20" font-weight="700" fill="#7850c2" text-anchor="start"><tspan x="44" dy="0">Qualification scope</tspan></text>
+      <text x="44" y="477" font-size="19" font-weight="700" fill="#193743" text-anchor="start"><tspan x="44" dy="0">Service role</tspan></text>
+      <text x="44" y="502" font-size="17" font-weight="400" fill="#48616d" text-anchor="start"><tspan x="44" dy="0">Cook</tspan></text>
+    </g>
+    <g data-ontology-class="activity">
+      <rect x="365" y="418" width="230" height="154" rx="9" fill="#fff" stroke="#d3dfe5" stroke-width="1.5"/>
+      <text x="381" y="446" font-size="20" font-weight="700" fill="#7850c2" text-anchor="start"><tspan x="381" dy="0">Activity / assignment</tspan></text>
+      <text x="381" y="477" font-size="19" font-weight="700" fill="#193743" text-anchor="start"><tspan x="381" dy="0">Position assignment</tspan></text>
+      <text x="381" y="502" font-size="17" font-weight="400" fill="#48616d" text-anchor="start"><tspan x="381" dy="0">Saturday Cook 2</tspan></text>
+    </g>
+    <g data-ontology-class="interval">
+      <rect x="702" y="418" width="230" height="154" rx="9" fill="#fff" stroke="#d3dfe5" stroke-width="1.5"/>
+      <text x="718" y="446" font-size="20" font-weight="700" fill="#7850c2" text-anchor="start"><tspan x="718" dy="0">Interval</tspan></text>
+      <text x="718" y="477" font-size="19" font-weight="700" fill="#193743" text-anchor="start"><tspan x="718" dy="0">Fixed service interval</tspan></text>
+      <text x="718" y="502" font-size="17" font-weight="400" fill="#48616d" text-anchor="start"><tspan x="718" dy="0">Saturday 6–10 p.m.</tspan></text>
+    </g>
+    <g data-ontology-class="qualification">
+      <rect x="28" y="670" width="230" height="154" rx="9" fill="#fff" stroke="#d3dfe5" stroke-width="1.5"/>
+      <text x="44" y="698" font-size="20" font-weight="700" fill="#7850c2" text-anchor="start"><tspan x="44" dy="0">Qualification</tspan></text>
+      <text x="44" y="729" font-size="19" font-weight="700" fill="#193743" text-anchor="start"><tspan x="44" dy="0">Employee role record</tspan></text>
+      <text x="44" y="754" font-size="17" font-weight="400" fill="#48616d" text-anchor="start"><tspan x="44" dy="0">Rowan qualified as cook</tspan></text>
+    </g>
+    <g data-ontology-class="resource">
+      <rect x="365" y="670" width="230" height="154" rx="9" fill="#fff" stroke="#d3dfe5" stroke-width="1.5"/>
+      <text x="381" y="698" font-size="20" font-weight="700" fill="#7850c2" text-anchor="start"><tspan x="381" dy="0">Resource</tspan></text>
+      <text x="381" y="729" font-size="19" font-weight="700" fill="#193743" text-anchor="start"><tspan x="381" dy="0">Employee</tspan></text>
+      <text x="381" y="754" font-size="17" font-weight="400" fill="#48616d" text-anchor="start"><tspan x="381" dy="0">Rowan · capacity 1</tspan></text>
+    </g>
+    <g data-ontology-class="availability">
+      <rect x="702" y="670" width="230" height="154" rx="9" fill="#fff" stroke="#d3dfe5" stroke-width="1.5"/>
+      <text x="718" y="698" font-size="20" font-weight="700" fill="#7850c2" text-anchor="start"><tspan x="718" dy="0">Availability</tspan></text>
+      <text x="718" y="729" font-size="19" font-weight="700" fill="#193743" text-anchor="start"><tspan x="718" dy="0">Employee window</tspan></text>
+      <text x="718" y="754" font-size="17" font-weight="400" fill="#48616d" text-anchor="start"><tspan x="718" dy="0">Saturday 6–10 p.m.</tspan></text>
+    </g>
+    <g><g><rect x="258.2" y="209" width="106.6" height="42" rx="3" fill="#f6f5f8"/><text x="311.5" y="226" font-size="17" font-weight="400" fill="#177681" text-anchor="middle"><tspan x="311.5" dy="0">implemented </tspan><tspan x="311.5" dy="20">by</tspan></text></g>
+      <g><rect x="603.8" y="229" width="89.39999999999999" height="22" rx="3" fill="#f6f5f8"/><text x="648.5" y="246" font-size="17" font-weight="400" fill="#177681" text-anchor="middle"><tspan x="648.5" dy="0">evaluates</tspan></text></g>
+      <g><rect x="608.1" y="343" width="80.8" height="22" rx="3" fill="#f6f5f8"/><text x="648.5" y="360" font-size="17" font-weight="400" fill="#177681" text-anchor="middle"><tspan x="648.5" dy="0">contains</tspan></text></g>
+      <g><rect x="271.1" y="481" width="80.8" height="22" rx="3" fill="#f6f5f8"/><text x="311.5" y="498" font-size="17" font-weight="400" fill="#177681" text-anchor="middle"><tspan x="311.5" dy="0">requires</tspan></text></g>
+      <g><rect x="608.1" y="481" width="80.8" height="22" rx="3" fill="#f6f5f8"/><text x="648.5" y="498" font-size="17" font-weight="400" fill="#177681" text-anchor="middle"><tspan x="648.5" dy="0">occupies</tspan></text></g>
+      <g><rect x="426.7" y="608" width="106.6" height="22" rx="3" fill="#f6f5f8"/><text x="480" y="625" font-size="17" font-weight="400" fill="#177681" text-anchor="middle"><tspan x="480" dy="0">assigned to</tspan></text></g>
+      <g><rect x="292.5" y="733" width="38" height="22" rx="3" fill="#f6f5f8"/><text x="311.5" y="750" font-size="17" font-weight="400" fill="#177681" text-anchor="middle"><tspan x="311.5" dy="0">has</tspan></text></g>
+      <g><rect x="111.2" y="608" width="63.599999999999994" height="22" rx="3" fill="#f6f5f8"/><text x="143" y="625" font-size="17" font-weight="400" fill="#177681" text-anchor="middle"><tspan x="143" dy="0">covers</tspan></text></g>
+      <g><rect x="629.5" y="733" width="38" height="22" rx="3" fill="#f6f5f8"/><text x="648.5" y="750" font-size="17" font-weight="400" fill="#177681" text-anchor="middle"><tspan x="648.5" dy="0">has</tspan></text></g>
+      <g><rect x="785.2" y="608" width="63.599999999999994" height="22" rx="3" fill="#f6f5f8"/><text x="817" y="625" font-size="17" font-weight="400" fill="#177681" text-anchor="middle"><tspan x="817" dy="0">covers</tspan></text></g></g>
+    <g data-ontology-native-checks="true"><rect x="28" y="846" width="904" height="182" rx="9" fill="#edf7f6" stroke="#a4ceca"/>
+      <text x="42" y="872" font-size="20" font-weight="700" fill="#193743" text-anchor="start"><tspan x="42" dy="0">Native checks specialize this core</tspan></text>
+      <text x="44" y="898" font-size="14" font-weight="700" fill="#7850c2" text-anchor="start"><tspan x="44" dy="0">QUALIFICATION</tspan></text>
+      <text x="210" y="898" font-size="17" font-weight="700" fill="#193743" text-anchor="start"><tspan x="210" dy="0">qualified-sat-dinner-cook-2</tspan></text>
+      <text x="210" y="918" font-size="17" font-weight="400" fill="#48616d" text-anchor="start"><tspan x="210" dy="0">The assigned employee has the required role.</tspan></text>
+      <text x="44" y="944" font-size="14" font-weight="700" fill="#7850c2" text-anchor="start"><tspan x="44" dy="0">AVAILABILITY</tspan></text>
+      <text x="210" y="944" font-size="17" font-weight="700" fill="#193743" text-anchor="start"><tspan x="210" dy="0">available-sat-dinner-cook-2</tspan></text>
+      <text x="210" y="964" font-size="17" font-weight="400" fill="#48616d" text-anchor="start"><tspan x="210" dy="0">The employee window covers the entire assignment.</tspan></text>
+      <text x="44" y="990" font-size="14" font-weight="700" fill="#7850c2" text-anchor="start"><tspan x="44" dy="0">CAPACITY</tspan></text>
+      <text x="210" y="990" font-size="17" font-weight="700" fill="#193743" text-anchor="start"><tspan x="210" dy="0">employee-capacity</tspan></text>
+      <text x="210" y="1010" font-size="17" font-weight="400" fill="#48616d" text-anchor="start"><tspan x="210" dy="0">Assignments respect each employee’s capacity.</tspan></text>
+    </g>
+    <g data-ontology-domain-extensions="true"><rect x="28" y="1040" width="904" height="72" rx="9" fill="#eee6f7" stroke="#cdbbdf"/>
+      <text x="42" y="1063" font-size="17" font-weight="700" fill="#7850c2" text-anchor="start"><tspan x="42" dy="0">Domain additions</tspan></text>
+      <text x="42" y="1085" font-size="17" font-weight="400" fill="#48616d" text-anchor="start"><tspan x="42" dy="0">Fixed service slots; whole-roster COVERAGE; employee REST and HOURS. </tspan><tspan x="42" dy="21">A change of employee keeps the slot’s interval fixed. All nine assignments are checked.</tspan></text>
+    </g>
+  </g>
+</svg>

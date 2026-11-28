@@ -62,7 +62,7 @@ readerDisclosures.forEach(details => {
 
 // A viewport threshold misses narrow columns beside navigation. Measure each
 // scroll region instead, and recheck when images, formulas, or layout resize.
-const scrollRegions = document.querySelectorAll('.gantt-scroll, .article-table-scroll, .blog-table-scroll, .blog-figure-scroll, .blog-equation, .model-chart-scroll, .ontology-graph-scroll, .table-scroll');
+const scrollRegions = document.querySelectorAll('.gantt-scroll, .practice-gantt-scroll, .article-table-scroll, .blog-table-scroll, .blog-figure-scroll, .blog-equation, .model-chart-scroll, .ontology-graph-scroll, .table-scroll');
 scrollRegions.forEach((region, index) => {
   const existingHint = region.nextElementSibling;
   let hint = existingHint?.matches('.gantt-scroll-hint, .blog-figure-hint, .model-chart-hint, .ontology-scroll-hint') ? existingHint : null;

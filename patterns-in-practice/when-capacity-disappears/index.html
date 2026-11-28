@@ -15,14 +15,14 @@
 
 
   <title>What can we still deliver when capacity disappears? | Hermod Labs</title>
-  <meta name="description" content="Compare a missing cook with a QA shortfall to see how Decision Lab assesses complete repairs, and what changes between the two applications.">
+  <meta name="description" content="See restaurant staffing and software delivery as specializations of the same decision structure, from requirements and options to matching schedules.">
   <meta name="author" content="Jonathan Nacionales">
 
   <link rel="canonical" href="https://hermodlabs.com/patterns-in-practice/when-capacity-disappears/">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Hermod Labs">
   <meta property="og:title" content="What can we still deliver when capacity disappears? | Hermod Labs">
-  <meta property="og:description" content="Compare a missing cook with a QA shortfall to see how Decision Lab assesses complete repairs, and what changes between the two applications.">
+  <meta property="og:description" content="See restaurant staffing and software delivery as specializations of the same decision structure, from requirements and options to matching schedules.">
   <meta property="og:url" content="https://hermodlabs.com/patterns-in-practice/when-capacity-disappears/">
   <meta property="og:image" content="https://hermodlabs.com/assets/hermod-wordmark.jpeg">
 
@@ -39,6 +39,7 @@
   <script src="../../assets/feature-flags.js" defer></script>
   <script src="../../assets/site.js" defer></script>
   <script src="../../assets/form-request.js" defer></script>
+  <script src="../../assets/practice-structures.js" defer></script>
 
 </head>
 <body>
@@ -82,7 +83,7 @@
 
     <p class="eyebrow">Repair a Disrupted Commitment</p>
     <h1>What can we still deliver when capacity disappears?</h1>
-    <p class="reading-description">Compare a missing cook with a QA shortfall to see how Decision Lab assesses complete repairs, and what changes between the two applications.</p>
+    <p class="reading-description">See restaurant staffing and software delivery as specializations of the same decision structure, from requirements and options to matching schedules.</p>
     <ul class="practice-situations" aria-label="Situations compared">
 
       <li>Restaurant staffing</li>
@@ -90,7 +91,7 @@
       <li>Software delivery</li>
 
     </ul>
-    <p class="reading-meta"><span class="article-author">Jonathan Nacionales</span> <span aria-hidden="true">·</span> 7 min read</p>
+    <p class="reading-meta"><span class="article-author">Jonathan Nacionales</span> <span aria-hidden="true">·</span> 14 min read</p>
   </div>
 </header>
 <div class="wrap reader-layout practice-reader-layout">
@@ -114,28 +115,352 @@
 
   <article class="reader-prose practice-prose" aria-label="What can we still deliver when capacity disappears?">
     <div class="reader-content"><p class="reader-lead">A cook becomes unavailable before the weekend. A software team discovers that its remaining quality assurance work exceeds its qualified capacity. Both teams have already made a promise. Both need an answer to the same immediate question: <strong>what can we still deliver?</strong></p>
-<p>The <a href="../../articles/patterns/repair-a-disrupted-commitment/index.html">Repair a Disrupted Commitment</a> pattern gives these situations a common starting point: retain the original obligation, supply complete recovery responses, and examine their consequences. These two fictional worked examples show how that approach changes when the work, resources and responsibilities change.</p>
+<p>The <a href="../../articles/patterns/repair-a-disrupted-commitment/index.html">Repair a Disrupted Commitment</a> pattern gives these situations a common starting point: retain the original obligation, supply complete recovery responses, and examine their consequences. Underneath the different vocabulary is the same decision structure: <strong>requirements check complete options made up of work assignments whose resources, qualifications and availability are examined together.</strong></p>
 
 <h2 id="keep-the-promise-visible">Keep the original promise in the comparison.</h2>
-<p>For restaurant manager Elena, the obligation is to cover the nine remaining roster positions across Saturday and Sunday. Nora cannot work Saturday’s 6–10 p.m. cooking shift. Moving another employee into that position may restore Saturday service while opening a gap on Sunday.</p>
+<p>For restaurant manager Elena, the obligation is to cover the nine remaining roster positions across Friday, Saturday and Sunday. Nora cannot work Saturday’s 6–10 p.m. cooking shift. A supplied repair may restore Saturday service while leaving a gap on Sunday.</p>
 <p>For release owner Nina, the obligation is to deliver core functionality and reporting by the original 5 p.m. cutoff. Remaining QA needs twelve hours for core and eight for reporting. Existing qualified capacity supplies sixteen hours. Deferring reporting reduces the workload and changes what the customer will receive.</p>
-<div class="article-table-scroll practice-comparison" role="region" tabindex="0" aria-label="Compare restaurant staffing and software release recovery">
+<div class="practice-ontology-family" aria-labelledby="shared-structure-heading">
+  <div class="practice-ontology-core">
+    <h3 id="shared-structure-heading">One core, two specializations.</h3>
+    <p>Complete a commitment <code>complete-a-commitment@1</code></p>
+    <p>Requirement → check → complete option → activity / assignment → resource and interval.</p>
+  </div>
+  <div class="practice-ontology-specializations">
+    <div><h4 id="restaurant-staffing">Restaurant staffing</h4><p>The shared core, specialized for fixed service positions, with coverage, rest and employee-hours rules.</p></div>
+    <div><h4 id="software-delivery">Software delivery</h4><p>The same core, specialized for QA and handoff tasks, with prerequisites and accepted scope or deadline revisions.</p></div>
+  </div>
+  <p>Both retained applications declare this same assessment template and represent activities, resources, requirements and constraints. <strong>The common core is part of both models.</strong> Each specialization adds its own meanings and rules.</p>
+</div>
+<div class="article-table-scroll practice-comparison" role="region" tabindex="0" aria-label="Map the shared ontology to restaurant staffing and software delivery">
   <table>
-    <caption>The shared decision structure takes different operational meanings.</caption>
-    <thead><tr><th scope="col">Decision element</th><th scope="col">Restaurant staffing</th><th scope="col">Software delivery</th></tr></thead>
+    <caption>The same ontology classes carry different domain meanings in both illustrations.</caption>
+    <thead><tr><th scope="col">Shared class</th><th scope="col">Restaurant specialization</th><th scope="col">Software delivery specialization</th></tr></thead>
     <tbody>
-      <tr><th scope="row">Retained obligation</th><td>Cover every remaining service position.</td><td>Deliver the agreed scope by the original cutoff.</td></tr>
-      <tr><th scope="row">Disruption</th><td>A qualified cook becomes unavailable.</td><td>Twenty hours of QA exceed sixteen qualified hours.</td></tr>
-      <tr><th scope="row">Complete responses</th><td>Bring in relief or coordinate changes across the roster.</td><td>Add qualified help or obtain acceptance of changed scope or timing.</td></tr>
-      <tr><th scope="row">Consequences to follow</th><td>A reassignment can uncover another service or violate employee and payroll limits.</td><td>A response must fit the actual build, dependencies, budget and release handoff.</td></tr>
+
+      <tr data-core-mapping="requirement"><th scope="row">Requirement</th><td>Roster requirements</td><td>Release requirements</td></tr>
+
+      <tr data-core-mapping="check"><th scope="row">Constraint / check</th><td>Predicate / capacity check</td><td>Predicate / capacity check</td></tr>
+
+      <tr data-core-mapping="option"><th scope="row">Complete option</th><td>Complete roster repair</td><td>Complete release arrangement</td></tr>
+
+      <tr data-core-mapping="scope"><th scope="row">Qualification scope</th><td>Service role</td><td>Build + environment</td></tr>
+
+      <tr data-core-mapping="activity"><th scope="row">Activity / assignment</th><td>Position assignment</td><td>QA / handoff task</td></tr>
+
+      <tr data-core-mapping="interval"><th scope="row">Interval</th><td>Fixed service interval</td><td>Proposed activity interval</td></tr>
+
+      <tr data-core-mapping="qualification"><th scope="row">Qualification</th><td>Employee role record</td><td>Scoped QA record</td></tr>
+
+      <tr data-core-mapping="resource"><th scope="row">Resource</th><td>Employee</td><td>QA resource / owner</td></tr>
+
+      <tr data-core-mapping="availability"><th scope="row">Availability</th><td>Employee window</td><td>Resource window</td></tr>
+
     </tbody>
   </table>
 </div>
-<p>In both applications, Decision Lab compares the supplied complete responses against the obligations and current records. The domain determines which conditions each response must satisfy.</p>
+<p>Both models check <strong>QUALIFICATION, AVAILABILITY, CAPACITY, BUDGET and BASIS</strong>. A cook’s role and a QA resource’s build qualification have different meanings, but occupy the same place in the structure: they establish whether the assigned resource is qualified for the required work. Likewise, the same availability relationship asks whether its recorded window covers the full assignment.</p>
+<p>The restaurant’s fixed service intervals make it a simpler timing case. The release extends the common structure with relationships between activities: some work must finish before other work starts, and handoff must wait for both testing branches. Restaurant staffing contributes its own coverage and employee rules. <strong>These are two specializations of a shared structure, with different additions.</strong></p>
+<p>Read each example in three connected views: <strong>the basis matrix shows which requirements each option satisfies; the ontology illustration shows what those requirements are about; the Gantt chart shows the same option’s assignments in time.</strong> Classes and relationships give the facts their meaning. The recorded facts and declared requirements then determine which supplied options qualify.</p>
+<p>The two ontology illustrations use identical core class labels, arrow relationships and layouts. Domain terms and example facts sit underneath. Both are generated from <a href="../../assets/patterns-in-practice/decision-structure.json">one shared ontology definition</a>, so their common structure can be inspected directly.</p>
 
 <h2 id="follow-the-roster">Restaurant staffing: follow every connected move.</h2>
 <p>The restaurant application supplies four complete repairs. With relief cook Rowan available until 10 p.m., two meet the requirements: relief coverage and a coordinated repair using existing staff.</p>
 <p>The coordinated response moves Theo to Saturday cooking. Ben covers Sunday cooking, and Ava covers Ben’s Sunday serving position. The other six positions stay unchanged. Each candidate is checked across the remaining roster for coverage, qualifications, full-interval availability, overlapping assignments, declared rest and hours, and remaining payroll.</p>
+
+<section class="practice-structure" data-practice-structure="roster-structure" data-default-option="relief" aria-labelledby="roster-structure-heading">
+  <h3 id="roster-structure-heading">Trace the roster requirements</h3>
+  <p class="practice-structure-intro">Start with the basis matrix. Choose an option to follow the same requirements through its structure and schedule.</p>
+  <div class="article-table-scroll practice-basis-matrix" role="region" tabindex="0" aria-label="Trace the roster requirements basis matrix">
+    <table>
+      <caption>Baseline basis matrix: every requirement applies to each complete repair.</caption>
+      <thead><tr><th scope="col">Requirement</th>
+
+        <th scope="col" data-trace-column="hold"><a class="practice-trace-fallback" href="#roster-structure-hold">Leave the gap</a><button type="button" data-trace-option="hold" aria-controls="roster-structure-hold" aria-pressed="false" hidden>Leave the gap<span>Show this option</span></button></th>
+
+        <th scope="col" data-trace-column="move-only"><a class="practice-trace-fallback" href="#roster-structure-move-only">Move Theo only</a><button type="button" data-trace-option="move-only" aria-controls="roster-structure-move-only" aria-pressed="false" hidden>Move Theo only<span>Show this option</span></button></th>
+
+        <th scope="col" data-trace-column="relief"><a class="practice-trace-fallback" href="#roster-structure-relief">Bring in Rowan</a><button type="button" data-trace-option="relief" aria-controls="roster-structure-relief" aria-pressed="false" hidden>Bring in Rowan<span>Show this option</span></button></th>
+
+        <th scope="col" data-trace-column="coupled"><a class="practice-trace-fallback" href="#roster-structure-coupled">Repair three assignments</a><button type="button" data-trace-option="coupled" aria-controls="roster-structure-coupled" aria-pressed="false" hidden>Repair three assignments<span>Show this option</span></button></th>
+
+      </tr></thead>
+      <tbody>
+
+        <tr data-trace-requirement="COVERAGE"><th scope="row"><strong>COVERAGE</strong><span>Every required position filled</span></th>
+
+          <td data-trace-column="hold" data-trace-finding="blocked" title="Saturday dinner: Cook (sat-dinner-cook-2) must be filled"><strong>Blocked</strong></td>
+
+          <td data-trace-column="move-only" data-trace-finding="blocked" title="Sunday lunch: Cook (sun-lunch-cook-1) must be filled"><strong>Blocked</strong></td>
+
+          <td data-trace-column="relief" data-trace-finding="pass" title="Every authored position has an employee for its complete interval.">Pass</td>
+
+          <td data-trace-column="coupled" data-trace-finding="pass" title="Every authored position has an employee for its complete interval.">Pass</td>
+
+        </tr>
+
+        <tr data-trace-requirement="QUALIFICATION"><th scope="row"><strong>QUALIFICATION</strong><span>Required qualifications</span></th>
+
+          <td data-trace-column="hold" data-trace-finding="blocked" title="Saturday dinner: Cook (sat-dinner-cook-2) needs a qualified employee"><strong>Blocked</strong></td>
+
+          <td data-trace-column="move-only" data-trace-finding="blocked" title="Sunday lunch: Cook (sun-lunch-cook-1) needs a qualified employee"><strong>Blocked</strong></td>
+
+          <td data-trace-column="relief" data-trace-finding="pass" title="Each assigned employee has the recorded qualification for that role.">Pass</td>
+
+          <td data-trace-column="coupled" data-trace-finding="pass" title="Each assigned employee has the recorded qualification for that role.">Pass</td>
+
+        </tr>
+
+        <tr data-trace-requirement="AVAILABILITY"><th scope="row"><strong>AVAILABILITY</strong><span>Full-interval availability</span></th>
+
+          <td data-trace-column="hold" data-trace-finding="blocked" title="Saturday dinner: Cook (sat-dinner-cook-2) needs availability for the whole assignment"><strong>Blocked</strong></td>
+
+          <td data-trace-column="move-only" data-trace-finding="blocked" title="Sunday lunch: Cook (sun-lunch-cook-1) needs availability for the whole assignment"><strong>Blocked</strong></td>
+
+          <td data-trace-column="relief" data-trace-finding="pass" title="Working availability covers the whole assignment; declared unpaid cancellations remain unavailable.">Pass</td>
+
+          <td data-trace-column="coupled" data-trace-finding="pass" title="Working availability covers the whole assignment; declared unpaid cancellations remain unavailable.">Pass</td>
+
+        </tr>
+
+        <tr data-trace-requirement="CAPACITY"><th scope="row"><strong>CAPACITY</strong><span>One assignment at a time</span></th>
+
+          <td data-trace-column="hold" data-trace-finding="pass" title="An employee cannot fill simultaneous positions or overlap an existing booking.">Pass</td>
+
+          <td data-trace-column="move-only" data-trace-finding="pass" title="An employee cannot fill simultaneous positions or overlap an existing booking.">Pass</td>
+
+          <td data-trace-column="relief" data-trace-finding="pass" title="An employee cannot fill simultaneous positions or overlap an existing booking.">Pass</td>
+
+          <td data-trace-column="coupled" data-trace-finding="pass" title="An employee cannot fill simultaneous positions or overlap an existing booking.">Pass</td>
+
+        </tr>
+
+        <tr data-trace-requirement="REST"><th scope="row"><strong>REST</strong><span>Declared rest between assignments</span></th>
+
+          <td data-trace-column="hold" data-trace-finding="pass" title="Prior work and remaining assignments leave the recorded minimum rest.">Pass</td>
+
+          <td data-trace-column="move-only" data-trace-finding="pass" title="Prior work and remaining assignments leave the recorded minimum rest.">Pass</td>
+
+          <td data-trace-column="relief" data-trace-finding="pass" title="Prior work and remaining assignments leave the recorded minimum rest.">Pass</td>
+
+          <td data-trace-column="coupled" data-trace-finding="pass" title="Prior work and remaining assignments leave the recorded minimum rest.">Pass</td>
+
+        </tr>
+
+        <tr data-trace-requirement="HOURS"><th scope="row"><strong>HOURS</strong><span>Declared weekly hours</span></th>
+
+          <td data-trace-column="hold" data-trace-finding="pass" title="Earlier worked minutes plus actual assignment durations fit the employee limit.">Pass</td>
+
+          <td data-trace-column="move-only" data-trace-finding="pass" title="Earlier worked minutes plus actual assignment durations fit the employee limit.">Pass</td>
+
+          <td data-trace-column="relief" data-trace-finding="pass" title="Earlier worked minutes plus actual assignment durations fit the employee limit.">Pass</td>
+
+          <td data-trace-column="coupled" data-trace-finding="pass" title="Earlier worked minutes plus actual assignment durations fit the employee limit.">Pass</td>
+
+        </tr>
+
+        <tr data-trace-requirement="BUDGET"><th scope="row"><strong>BUDGET</strong><span>Remaining payroll limit</span></th>
+
+          <td data-trace-column="hold" data-trace-finding="pass" title="Complete remaining payroll fits the recorded limit; unpaid cancellations are excluded from the retained baseline.">Pass</td>
+
+          <td data-trace-column="move-only" data-trace-finding="pass" title="Complete remaining payroll fits the recorded limit; unpaid cancellations are excluded from the retained baseline.">Pass</td>
+
+          <td data-trace-column="relief" data-trace-finding="pass" title="Complete remaining payroll fits the recorded limit; unpaid cancellations are excluded from the retained baseline.">Pass</td>
+
+          <td data-trace-column="coupled" data-trace-finding="pass" title="Complete remaining payroll fits the recorded limit; unpaid cancellations are excluded from the retained baseline.">Pass</td>
+
+        </tr>
+
+        <tr data-trace-requirement="BASIS"><th scope="row"><strong>BASIS</strong><span>Authored calculation basis</span></th>
+
+          <td data-trace-column="hold" data-trace-finding="pass" title="Fixed identities, exclusive employee capacities and Boolean counts retain their authored meaning.">Pass</td>
+
+          <td data-trace-column="move-only" data-trace-finding="pass" title="Fixed identities, exclusive employee capacities and Boolean counts retain their authored meaning.">Pass</td>
+
+          <td data-trace-column="relief" data-trace-finding="pass" title="Fixed identities, exclusive employee capacities and Boolean counts retain their authored meaning.">Pass</td>
+
+          <td data-trace-column="coupled" data-trace-finding="pass" title="Fixed identities, exclusive employee capacities and Boolean counts retain their authored meaning.">Pass</td>
+
+        </tr>
+
+      </tbody>
+    </table>
+  </div>
+  <p class="practice-structure-key">Every mandatory row must pass. These cells summarize the retained assessment; the controls inspect its supplied options.</p>
+
+  <h4 id="the-shared-structure-as-restaurant-staffing">The shared structure as restaurant staffing</h4>
+  <p>Here an Activity / assignment is a service-position assignment, its Resource is an employee, and its Qualification scope is a role. The shared AVAILABILITY relationship checks that the resource window covers the entire assigned interval. Fixed service slots add whole-roster coverage, rest and hours rules to this common structure.</p>
+  <figure class="practice-ontology">
+    <a href="../../assets/patterns-in-practice/roster-structure.svg" aria-label="Open the trace the roster requirements ontology illustration at full size"><picture><source media="(max-width: 650px)" srcset="../../assets/patterns-in-practice/roster-structure-mobile.svg" width="400" height="1760"><img src="../../assets/patterns-in-practice/roster-structure.svg" width="960" height="1120" alt="Restaurant specialization of the shared complete-a-commitment structure. A requirement has checks of a complete option containing activities assigned to resources over intervals. A position assignment is an activity, an employee is a resource, and the qualification scope is a service role. The same classes and arrows appear in the software delivery illustration." loading="lazy" decoding="async"></picture></a>
+    <figcaption>The shared class names, positions and arrows match the software delivery illustration. Domain terms and example facts specialize them. Illustrated instance: Bring in Rowan; the selected Gantt below shows the assignments of whichever option you choose. <a href="../../assets/patterns-in-practice/roster-structure.svg">View full size</a></figcaption>
+  </figure>
+
+  <p data-trace-announcement class="visually-hidden" role="status" aria-live="polite"></p>
+
+  <section class="practice-trace-panel" id="roster-structure-hold" data-trace-panel="hold" aria-labelledby="roster-structure-hold-heading">
+    <h4 id="roster-structure-hold-heading">Leave the gap: structure in time</h4>
+    <p class="practice-option-standing is-blocked">Blocked under the recorded basis</p>
+    <p>The Saturday cooking position has no employee. Its declared interval still exists, but coverage, qualification and availability cannot be established.</p>
+
+    <ul class="practice-option-blockers" aria-label="Requirements blocking this option">
+
+      <li><strong>COVERAGE</strong> — Saturday dinner: Cook (sat-dinner-cook-2) must be filled</li>
+
+      <li><strong>QUALIFICATION</strong> — Saturday dinner: Cook (sat-dinner-cook-2) needs a qualified employee</li>
+
+      <li><strong>AVAILABILITY</strong> — Saturday dinner: Cook (sat-dinner-cook-2) needs availability for the whole assignment</li>
+
+    </ul>
+
+    <figure class="practice-gantt" aria-labelledby="roster-structure-hold-caption">
+      <div class="practice-gantt-scroll" role="region" tabindex="0" aria-label="Leave the gap planned Gantt chart">
+        <div class="practice-gantt-chart">
+          <div class="practice-gantt-axis"><span>Activity / assigned resource</span><div><span style="--tick: 0%">Sat midnight</span><span style="--tick: 30%">Sat noon</span><span style="--tick: 60%">Sun midnight</span><span style="--tick: 100%">Sun 4 p.m.</span></div></div>
+
+          <div class="practice-gantt-row" data-activity="sat-dinner-cook-2" data-actor="Unfilled" data-start="8280" data-end="8520">
+            <div class="practice-gantt-label"><strong>Saturday dinner: Cook 2</strong><span>Unfilled · Saturday 6 p.m.–10 p.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 30%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 60%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-unfilled" style="--start: 45%; --span: 10%" aria-hidden="true"></span></div>
+          </div>
+
+          <div class="practice-gantt-row" data-activity="sun-lunch-cook-1" data-actor="Theo" data-start="9360" data-end="9600">
+            <div class="practice-gantt-label"><strong>Sunday lunch: Cook 1</strong><span>Theo · Sunday 12 p.m.–4 p.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 30%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 60%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-work" style="--start: 90%; --span: 10%" aria-hidden="true"></span></div>
+          </div>
+
+          <div class="practice-gantt-row" data-activity="sun-lunch-server" data-actor="Ben" data-start="9360" data-end="9600">
+            <div class="practice-gantt-label"><strong>Sunday lunch: Server</strong><span>Ben · Sunday 12 p.m.–4 p.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 30%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 60%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-work" style="--start: 90%; --span: 10%" aria-hidden="true"></span></div>
+          </div>
+
+
+        </div>
+      </div>
+      <figcaption id="roster-structure-hold-caption">Three affected positions are plotted on one Saturday–Sunday clock. The other six positions remain part of the complete matrix assessment. Outlined bars are availability records; dashed bars are unfilled assignments. On Rowan’s comparison, rust marks the 90 minutes outside shortened availability.</figcaption>
+    </figure>
+  </section>
+
+  <section class="practice-trace-panel" id="roster-structure-move-only" data-trace-panel="move-only" aria-labelledby="roster-structure-move-only-heading">
+    <h4 id="roster-structure-move-only-heading">Move Theo only: structure in time</h4>
+    <p class="practice-option-standing is-blocked">Blocked under the recorded basis</p>
+    <p>This supplied proposal assigns Theo on Saturday and leaves Sunday Cook 1 unfilled. The full-roster requirement checks that Sunday assignment too. The model does not invent a replacement.</p>
+
+    <ul class="practice-option-blockers" aria-label="Requirements blocking this option">
+
+      <li><strong>COVERAGE</strong> — Sunday lunch: Cook (sun-lunch-cook-1) must be filled</li>
+
+      <li><strong>QUALIFICATION</strong> — Sunday lunch: Cook (sun-lunch-cook-1) needs a qualified employee</li>
+
+      <li><strong>AVAILABILITY</strong> — Sunday lunch: Cook (sun-lunch-cook-1) needs availability for the whole assignment</li>
+
+    </ul>
+
+    <figure class="practice-gantt" aria-labelledby="roster-structure-move-only-caption">
+      <div class="practice-gantt-scroll" role="region" tabindex="0" aria-label="Move Theo only planned Gantt chart">
+        <div class="practice-gantt-chart">
+          <div class="practice-gantt-axis"><span>Activity / assigned resource</span><div><span style="--tick: 0%">Sat midnight</span><span style="--tick: 30%">Sat noon</span><span style="--tick: 60%">Sun midnight</span><span style="--tick: 100%">Sun 4 p.m.</span></div></div>
+
+          <div class="practice-gantt-row" data-activity="sat-dinner-cook-2" data-actor="Theo" data-start="8280" data-end="8520">
+            <div class="practice-gantt-label"><strong>Saturday dinner: Cook 2</strong><span>Theo · Saturday 6 p.m.–10 p.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 30%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 60%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-work" style="--start: 45%; --span: 10%" aria-hidden="true"></span></div>
+          </div>
+
+          <div class="practice-gantt-row" data-activity="sun-lunch-cook-1" data-actor="Unfilled" data-start="9360" data-end="9600">
+            <div class="practice-gantt-label"><strong>Sunday lunch: Cook 1</strong><span>Unfilled · Sunday 12 p.m.–4 p.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 30%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 60%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-unfilled" style="--start: 90%; --span: 10%" aria-hidden="true"></span></div>
+          </div>
+
+          <div class="practice-gantt-row" data-activity="sun-lunch-server" data-actor="Ben" data-start="9360" data-end="9600">
+            <div class="practice-gantt-label"><strong>Sunday lunch: Server</strong><span>Ben · Sunday 12 p.m.–4 p.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 30%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 60%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-work" style="--start: 90%; --span: 10%" aria-hidden="true"></span></div>
+          </div>
+
+
+        </div>
+      </div>
+      <figcaption id="roster-structure-move-only-caption">Three affected positions are plotted on one Saturday–Sunday clock. The other six positions remain part of the complete matrix assessment. Outlined bars are availability records; dashed bars are unfilled assignments. On Rowan’s comparison, rust marks the 90 minutes outside shortened availability.</figcaption>
+    </figure>
+  </section>
+
+  <section class="practice-trace-panel" id="roster-structure-relief" data-trace-panel="relief" aria-labelledby="roster-structure-relief-heading">
+    <h4 id="roster-structure-relief-heading">Bring in Rowan: structure in time</h4>
+    <p class="practice-option-standing">Meets all recorded requirements</p>
+    <p>Rowan fills Saturday Cook 2, while Theo and Ben retain their Sunday positions. Full availability covers the four-hour assignment. Shortening only Rowan’s availability leaves its last 90 minutes uncovered.</p>
+
+    <figure class="practice-gantt" aria-labelledby="roster-structure-relief-caption">
+      <div class="practice-gantt-scroll" role="region" tabindex="0" aria-label="Bring in Rowan planned Gantt chart">
+        <div class="practice-gantt-chart">
+          <div class="practice-gantt-axis"><span>Activity / assigned resource</span><div><span style="--tick: 0%">Sat midnight</span><span style="--tick: 30%">Sat noon</span><span style="--tick: 60%">Sun midnight</span><span style="--tick: 100%">Sun 4 p.m.</span></div></div>
+
+          <div class="practice-gantt-row" data-activity="sat-dinner-cook-2" data-actor="Rowan" data-start="8280" data-end="8520">
+            <div class="practice-gantt-label"><strong>Saturday dinner: Cook 2</strong><span>Rowan · Saturday 6 p.m.–10 p.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 30%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 60%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-work" style="--start: 45%; --span: 10%" aria-hidden="true"></span></div>
+          </div>
+
+          <div class="practice-gantt-row" data-activity="sun-lunch-cook-1" data-actor="Theo" data-start="9360" data-end="9600">
+            <div class="practice-gantt-label"><strong>Sunday lunch: Cook 1</strong><span>Theo · Sunday 12 p.m.–4 p.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 30%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 60%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-work" style="--start: 90%; --span: 10%" aria-hidden="true"></span></div>
+          </div>
+
+          <div class="practice-gantt-row" data-activity="sun-lunch-server" data-actor="Ben" data-start="9360" data-end="9600">
+            <div class="practice-gantt-label"><strong>Sunday lunch: Server</strong><span>Ben · Sunday 12 p.m.–4 p.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 30%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 60%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-work" style="--start: 90%; --span: 10%" aria-hidden="true"></span></div>
+          </div>
+
+          <div class="practice-gantt-row" data-activity="full-availability" data-actor="Rowan" data-start="8280" data-end="8520">
+            <div class="practice-gantt-label"><strong>Full availability</strong><span>Rowan · Saturday 6 p.m.–10 p.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 30%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 60%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-availability" style="--start: 45%; --span: 10%" aria-hidden="true"></span></div>
+          </div>
+
+          <div class="practice-gantt-row" data-activity="short-availability" data-actor="Rowan" data-start="8280" data-end="8430">
+            <div class="practice-gantt-label"><strong>Shortened availability</strong><span>Rowan · Saturday 6 p.m.–8:30 p.m.</span><span class="practice-gantt-note">90 minutes uncovered before the assignment ends</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 30%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 60%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-availability" style="--start: 45%; --span: 6.25%" aria-hidden="true"></span><span class="practice-gantt-bar is-gap" data-uncovered-start="8430" data-uncovered-end="8520" style="--start: 51.24999999999999%; --span: 3.75%" aria-hidden="true"></span></div>
+          </div>
+
+
+        </div>
+      </div>
+      <figcaption id="roster-structure-relief-caption">Three affected positions are plotted on one Saturday–Sunday clock. The other six positions remain part of the complete matrix assessment. Outlined bars are availability records; dashed bars are unfilled assignments. On Rowan’s comparison, rust marks the 90 minutes outside shortened availability.</figcaption>
+    </figure>
+  </section>
+
+  <section class="practice-trace-panel" id="roster-structure-coupled" data-trace-panel="coupled" aria-labelledby="roster-structure-coupled-heading">
+    <h4 id="roster-structure-coupled-heading">Repair three assignments: structure in time</h4>
+    <p class="practice-option-standing">Meets all recorded requirements</p>
+    <p>Theo fills Saturday Cook 2, Ben fills Sunday Cook 1, and Ava fills Sunday serving. These are the assignments in this supplied complete repair; the other six positions are unchanged.</p>
+
+    <figure class="practice-gantt" aria-labelledby="roster-structure-coupled-caption">
+      <div class="practice-gantt-scroll" role="region" tabindex="0" aria-label="Repair three assignments planned Gantt chart">
+        <div class="practice-gantt-chart">
+          <div class="practice-gantt-axis"><span>Activity / assigned resource</span><div><span style="--tick: 0%">Sat midnight</span><span style="--tick: 30%">Sat noon</span><span style="--tick: 60%">Sun midnight</span><span style="--tick: 100%">Sun 4 p.m.</span></div></div>
+
+          <div class="practice-gantt-row" data-activity="sat-dinner-cook-2" data-actor="Theo" data-start="8280" data-end="8520">
+            <div class="practice-gantt-label"><strong>Saturday dinner: Cook 2</strong><span>Theo · Saturday 6 p.m.–10 p.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 30%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 60%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-work" style="--start: 45%; --span: 10%" aria-hidden="true"></span></div>
+          </div>
+
+          <div class="practice-gantt-row" data-activity="sun-lunch-cook-1" data-actor="Ben" data-start="9360" data-end="9600">
+            <div class="practice-gantt-label"><strong>Sunday lunch: Cook 1</strong><span>Ben · Sunday 12 p.m.–4 p.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 30%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 60%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-work" style="--start: 90%; --span: 10%" aria-hidden="true"></span></div>
+          </div>
+
+          <div class="practice-gantt-row" data-activity="sun-lunch-server" data-actor="Ava" data-start="9360" data-end="9600">
+            <div class="practice-gantt-label"><strong>Sunday lunch: Server</strong><span>Ava · Sunday 12 p.m.–4 p.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 30%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 60%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-work" style="--start: 90%; --span: 10%" aria-hidden="true"></span></div>
+          </div>
+
+
+        </div>
+      </div>
+      <figcaption id="roster-structure-coupled-caption">Three affected positions are plotted on one Saturday–Sunday clock. The other six positions remain part of the complete matrix assessment. Outlined bars are availability records; dashed bars are unfilled assignments. On Rowan’s comparison, rust marks the 90 minutes outside shortened availability.</figcaption>
+    </figure>
+  </section>
+
+  <p class="practice-structure-change"><strong>Change one fact.</strong> The retained changed case shortens Rowan’s availability from 10 p.m. to 8:30 p.m. The assignment still ends at 10 p.m.; its last 90 minutes fail AVAILABILITY. The coordinated repair still passes.</p>
+  <p class="practice-structure-source">The matrix and Gantt values are copied from the <a href="../../assets/use-cases/article-refresh/verified-2026-11-23/restaurant/baseline.run.json">retained native case</a>. Inspect the <a href="../../assets/use-cases/article-refresh/verified-2026-11-23/restaurant/short.run.json">changed case</a> and <a href="../../assets/use-cases/article-refresh/verified-2026-11-23/restaurant/verification.json">capture record</a>. The ontology illustration explains the authored concepts and relationships; the recorded facts and requirements determine the finding.</p>
+</section>
+
+<details class="disclosure practice-native-report">
+  <summary>Inspect the native roster finding</summary>
 
 
 
@@ -145,11 +470,329 @@
   <figcaption><strong>Restaurant staffing.</strong> Two of the four supplied complete repairs meet the retained roster requirements. Following the connected assignments keeps a local Saturday repair from hiding a Sunday gap. <a href="../../assets/use-cases/article-refresh/verified-2026-11-23/restaurant/baseline.png">View full size</a></figcaption>
 </figure>
 
+</details>
 <p>The useful output is a complete proposal Elena can discuss with the team. This feasibility comparison establishes no preferred repair. Choosing between the passing responses can bring a further question about payroll or preserving published assignments.</p>
 
 <h2 id="use-the-right-capacity">Software delivery: additional capacity must fit the work.</h2>
 <p>The release application also supplies four responses. Full delivery with existing QA is blocked. Core-only delivery needs an accepted scope revision. Delivery on a later date needs an accepted deadline revision.</p>
 <p>The remaining response adds a qualified four-hour independent regression package for $400, within the recorded $500 limit. It preserves both core and reporting, includes the one-hour release handoff, and reaches the original cutoff exactly. There is no modeled deadline slack.</p>
+<p>The authored twelve-hour core package contains seven hours of primary QA, four of independent regression and one of integration. Reporting adds eight hours to that integration phase. With additional help taking regression, existing QA can use its sixteen hours for primary QA and nine hours of integration/reporting. Independent regression and integration/reporting can overlap because they use separate qualified resources; the handoff must wait for both.</p>
+
+<section class="practice-structure" data-practice-structure="release-structure" data-default-option="extra-help" aria-labelledby="release-structure-heading">
+  <h3 id="release-structure-heading">Trace the release requirements</h3>
+  <p class="practice-structure-intro">Start with the basis matrix. Choose an option to follow the same requirements through its structure and schedule.</p>
+  <div class="article-table-scroll practice-basis-matrix" role="region" tabindex="0" aria-label="Trace the release requirements basis matrix">
+    <table>
+      <caption>Baseline basis matrix: all four complete arrangements, before any scope or deadline revision is accepted.</caption>
+      <thead><tr><th scope="col">Requirement</th>
+
+        <th scope="col" data-trace-column="original"><a class="practice-trace-fallback" href="#release-structure-original">Full release with existing QA</a><button type="button" data-trace-option="original" aria-controls="release-structure-original" aria-pressed="false" hidden>Full release with existing QA<span>Show this option</span></button></th>
+
+        <th scope="col" data-trace-column="core-only"><a class="practice-trace-fallback" href="#release-structure-core-only">Core release with reporting deferred</a><button type="button" data-trace-option="core-only" aria-controls="release-structure-core-only" aria-pressed="false" hidden>Core release with reporting deferred<span>Show this option</span></button></th>
+
+        <th scope="col" data-trace-column="extra-help"><a class="practice-trace-fallback" href="#release-structure-extra-help">Full release with additional qualified QA</a><button type="button" data-trace-option="extra-help" aria-controls="release-structure-extra-help" aria-pressed="false" hidden>Full release with additional qualified QA<span>Show this option</span></button></th>
+
+        <th scope="col" data-trace-column="later-release"><a class="practice-trace-fallback" href="#release-structure-later-release">Full release on the proposed later date</a><button type="button" data-trace-option="later-release" aria-controls="release-structure-later-release" aria-pressed="false" hidden>Full release on the proposed later date<span>Show this option</span></button></th>
+
+      </tr></thead>
+      <tbody>
+
+        <tr data-trace-requirement="SCOPE"><th scope="row"><strong>SCOPE</strong><span>Recorded release scope</span></th>
+
+          <td data-trace-column="original" data-trace-finding="pass" title="Core QA is retained. Deferring reporting requires an explicitly accepted scope amendment for this release.">Pass</td>
+
+          <td data-trace-column="core-only" data-trace-finding="blocked" title="Deferring reporting requires an accepted scope amendment"><strong>Blocked</strong></td>
+
+          <td data-trace-column="extra-help" data-trace-finding="pass" title="Core QA is retained. Deferring reporting requires an explicitly accepted scope amendment for this release.">Pass</td>
+
+          <td data-trace-column="later-release" data-trace-finding="pass" title="Core QA is retained. Deferring reporting requires an explicitly accepted scope amendment for this release.">Pass</td>
+
+        </tr>
+
+        <tr data-trace-requirement="TIME"><th scope="row"><strong>TIME</strong><span>Recorded release deadline</span></th>
+
+          <td data-trace-column="original" data-trace-finding="blocked" title="All selected QA and the complete handoff must finish by the applicable deadline"><strong>Blocked</strong></td>
+
+          <td data-trace-column="core-only" data-trace-finding="pass" title="All QA and the complete handoff finish by the original deadline or a proposed deadline matching the explicitly accepted revised deadline.">Pass</td>
+
+          <td data-trace-column="extra-help" data-trace-finding="pass" title="All QA and the complete handoff finish by the original deadline or a proposed deadline matching the explicitly accepted revised deadline.">Pass</td>
+
+          <td data-trace-column="later-release" data-trace-finding="blocked" title="A later release requires acceptance of this exact proposed deadline"><strong>Blocked</strong></td>
+
+        </tr>
+
+        <tr data-trace-requirement="QUALIFICATION"><th scope="row"><strong>QUALIFICATION</strong><span>Qualified QA for this build</span></th>
+
+          <td data-trace-column="original" data-trace-finding="pass" title="Each actual QA resource has a qualification covering this build, environment and full assigned interval.">Pass</td>
+
+          <td data-trace-column="core-only" data-trace-finding="pass" title="Each actual QA resource has a qualification covering this build, environment and full assigned interval.">Pass</td>
+
+          <td data-trace-column="extra-help" data-trace-finding="pass" title="Each actual QA resource has a qualification covering this build, environment and full assigned interval.">Pass</td>
+
+          <td data-trace-column="later-release" data-trace-finding="pass" title="Each actual QA resource has a qualification covering this build, environment and full assigned interval.">Pass</td>
+
+        </tr>
+
+        <tr data-trace-requirement="AVAILABILITY"><th scope="row"><strong>AVAILABILITY</strong><span>Whole-activity availability</span></th>
+
+          <td data-trace-column="original" data-trace-finding="blocked" title="Working availability must cover integration qa"><strong>Blocked</strong></td>
+
+          <td data-trace-column="core-only" data-trace-finding="pass" title="Recorded working availability covers every complete assigned activity.">Pass</td>
+
+          <td data-trace-column="extra-help" data-trace-finding="pass" title="Recorded working availability covers every complete assigned activity.">Pass</td>
+
+          <td data-trace-column="later-release" data-trace-finding="pass" title="Recorded working availability covers every complete assigned activity.">Pass</td>
+
+        </tr>
+
+        <tr data-trace-requirement="CAPACITY"><th scope="row"><strong>CAPACITY</strong><span>Exclusive QA and handoff resources</span></th>
+
+          <td data-trace-column="original" data-trace-finding="pass" title="Activities and existing bookings cannot use the same exclusive resource simultaneously.">Pass</td>
+
+          <td data-trace-column="core-only" data-trace-finding="pass" title="Activities and existing bookings cannot use the same exclusive resource simultaneously.">Pass</td>
+
+          <td data-trace-column="extra-help" data-trace-finding="pass" title="Activities and existing bookings cannot use the same exclusive resource simultaneously.">Pass</td>
+
+          <td data-trace-column="later-release" data-trace-finding="pass" title="Activities and existing bookings cannot use the same exclusive resource simultaneously.">Pass</td>
+
+        </tr>
+
+        <tr data-trace-requirement="PREREQUISITES"><th scope="row"><strong>PREREQUISITES</strong><span>Confirmed release prerequisite</span></th>
+
+          <td data-trace-column="original" data-trace-finding="pass" title="The recorded prerequisite is confirmed; a ticket status alone does not establish it.">Pass</td>
+
+          <td data-trace-column="core-only" data-trace-finding="pass" title="The recorded prerequisite is confirmed; a ticket status alone does not establish it.">Pass</td>
+
+          <td data-trace-column="extra-help" data-trace-finding="pass" title="The recorded prerequisite is confirmed; a ticket status alone does not establish it.">Pass</td>
+
+          <td data-trace-column="later-release" data-trace-finding="pass" title="The recorded prerequisite is confirmed; a ticket status alone does not establish it.">Pass</td>
+
+        </tr>
+
+        <tr data-trace-requirement="ACCESS"><th scope="row"><strong>ACCESS</strong><span>Recorded release authority</span></th>
+
+          <td data-trace-column="original" data-trace-finding="pass" title="The recorded release authorization is present. This does not obtain an external approval.">Pass</td>
+
+          <td data-trace-column="core-only" data-trace-finding="pass" title="The recorded release authorization is present. This does not obtain an external approval.">Pass</td>
+
+          <td data-trace-column="extra-help" data-trace-finding="pass" title="The recorded release authorization is present. This does not obtain an external approval.">Pass</td>
+
+          <td data-trace-column="later-release" data-trace-finding="pass" title="The recorded release authorization is present. This does not obtain an external approval.">Pass</td>
+
+        </tr>
+
+        <tr data-trace-requirement="BUDGET"><th scope="row"><strong>BUDGET</strong><span>Additional spending limit</span></th>
+
+          <td data-trace-column="original" data-trace-finding="pass" title="The flat accepted fee for the complete additional QA engagement fits the recorded limit.">Pass</td>
+
+          <td data-trace-column="core-only" data-trace-finding="pass" title="The flat accepted fee for the complete additional QA engagement fits the recorded limit.">Pass</td>
+
+          <td data-trace-column="extra-help" data-trace-finding="pass" title="The flat accepted fee for the complete additional QA engagement fits the recorded limit.">Pass</td>
+
+          <td data-trace-column="later-release" data-trace-finding="pass" title="The flat accepted fee for the complete additional QA engagement fits the recorded limit.">Pass</td>
+
+        </tr>
+
+        <tr data-trace-requirement="BASIS"><th scope="row"><strong>BASIS</strong><span>Authored arrangement meaning</span></th>
+
+          <td data-trace-column="original" data-trace-finding="pass" title="Case inputs cannot rewrite which scope, deadline or resources an arrangement represents.">Pass</td>
+
+          <td data-trace-column="core-only" data-trace-finding="pass" title="Case inputs cannot rewrite which scope, deadline or resources an arrangement represents.">Pass</td>
+
+          <td data-trace-column="extra-help" data-trace-finding="pass" title="Case inputs cannot rewrite which scope, deadline or resources an arrangement represents.">Pass</td>
+
+          <td data-trace-column="later-release" data-trace-finding="pass" title="Case inputs cannot rewrite which scope, deadline or resources an arrangement represents.">Pass</td>
+
+        </tr>
+
+      </tbody>
+    </table>
+  </div>
+  <p class="practice-structure-key">Every mandatory row must pass. These cells summarize the retained assessment; the controls inspect its supplied options.</p>
+
+  <h4 id="the-same-structure-as-software-delivery">The same structure as software delivery</h4>
+  <p>Keep the same Activity / assignment, Resource, Interval, Qualification and Availability relationships. A QA task replaces a service position; its qualification scope identifies the build and environment. This is distinct from the SCOPE requirement about agreed deliverables. This specialization adds activity prerequisites and accepted scope or deadline revisions. Those additional checks explain why a usable schedule depends on more than its finishing time.</p>
+  <figure class="practice-ontology">
+    <a href="../../assets/patterns-in-practice/release-structure.svg" aria-label="Open the trace the release requirements ontology illustration at full size"><picture><source media="(max-width: 650px)" srcset="../../assets/patterns-in-practice/release-structure-mobile.svg" width="400" height="1760"><img src="../../assets/patterns-in-practice/release-structure.svg" width="960" height="1120" alt="Software delivery specialization of the same complete-a-commitment structure used for the restaurant. Activities are QA or handoff tasks, resources are QA staff or the release owner, and qualification scope identifies the build and environment. The same requirement-to-option graph is extended by prerequisite and accepted-revision rules." loading="lazy" decoding="async"></picture></a>
+    <figcaption>The same core classes and arrows now carry release meanings. Illustrated instance: additional qualified QA for regression. The release also checks prerequisites, deadline and accepted changes. The selected Gantt below shows the activities of whichever option you choose. <a href="../../assets/patterns-in-practice/release-structure.svg">View full size</a></figcaption>
+  </figure>
+
+  <p data-trace-announcement class="visually-hidden" role="status" aria-live="polite"></p>
+
+  <section class="practice-trace-panel" id="release-structure-original" data-trace-panel="original" aria-labelledby="release-structure-original-heading">
+    <h4 id="release-structure-original-heading">Full release with existing QA: structure in time</h4>
+    <p class="practice-option-standing is-blocked">Blocked under the recorded basis</p>
+    <p>One exclusive QA resource performs regression before integration/reporting. Integration extends beyond its recorded 4 p.m. availability; the handoff finishes at 9 p.m., after the 5 p.m. deadline.</p>
+
+    <ul class="practice-option-blockers" aria-label="Requirements blocking this option">
+
+      <li><strong>TIME</strong> — All selected QA and the complete handoff must finish by the applicable deadline</li>
+
+      <li><strong>AVAILABILITY</strong> — Working availability must cover integration qa</li>
+
+    </ul>
+
+    <figure class="practice-gantt" aria-labelledby="release-structure-original-caption">
+      <div class="practice-gantt-scroll" role="region" tabindex="0" aria-label="Full release with existing QA planned Gantt chart">
+        <div class="practice-gantt-chart">
+          <div class="practice-gantt-axis"><span>Activity / assigned resource</span><div><span style="--tick: 0%">Mon midnight</span><span style="--tick: 33.333333333333336%">Mon noon</span><span style="--tick: 66.66666666666667%">Tue midnight</span><span style="--tick: 100%">Tue noon</span></div></div>
+
+          <div class="practice-gantt-row" data-activity="primary-core-qa" data-actor="Existing qualified QA" data-start="0" data-end="420">
+            <div class="practice-gantt-label"><strong>Primary core QA</strong><span>Existing qualified QA · Monday 12 a.m.–7 a.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 33.333333333333336%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 66.66666666666667%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-work" style="--start: 0%; --span: 19.444444444444446%" aria-hidden="true"></span><span class="practice-gantt-cutoff" style="--cutoff: 47.22222222222222%" aria-hidden="true"></span></div>
+          </div>
+
+          <div class="practice-gantt-row" data-activity="independent-regression" data-actor="Existing qualified QA" data-start="420" data-end="660">
+            <div class="practice-gantt-label"><strong>Independent regression</strong><span>Existing qualified QA · Monday 7 a.m.–11 a.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 33.333333333333336%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 66.66666666666667%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-work" style="--start: 19.444444444444446%; --span: 11.11111111111111%" aria-hidden="true"></span><span class="practice-gantt-cutoff" style="--cutoff: 47.22222222222222%" aria-hidden="true"></span></div>
+          </div>
+
+          <div class="practice-gantt-row" data-activity="integration-qa" data-actor="Existing qualified QA" data-start="660" data-end="1200">
+            <div class="practice-gantt-label"><strong>Integration + reporting</strong><span>Existing qualified QA · Monday 11 a.m.–8 p.m.</span><span class="practice-gantt-note">Recorded availability ends Monday 4 p.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 33.333333333333336%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 66.66666666666667%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-work" style="--start: 30.555555555555557%; --span: 25%" aria-hidden="true"></span><span class="practice-gantt-bar is-gap" data-uncovered-start="960" data-uncovered-end="1200" style="--start: 44.44444444444444%; --span: 11.11111111111111%" aria-hidden="true"></span><span class="practice-gantt-cutoff" style="--cutoff: 47.22222222222222%" aria-hidden="true"></span></div>
+          </div>
+
+          <div class="practice-gantt-row" data-activity="release-handoff" data-actor="Release owner" data-start="1200" data-end="1260">
+            <div class="practice-gantt-label"><strong>Complete handoff</strong><span>Release owner · Monday 8 p.m.–9 p.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 33.333333333333336%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 66.66666666666667%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-work" style="--start: 55.55555555555556%; --span: 2.7777777777777777%" aria-hidden="true"></span><span class="practice-gantt-cutoff" style="--cutoff: 47.22222222222222%" aria-hidden="true"></span></div>
+          </div>
+
+<p class="practice-gantt-cutoff-label">Original deadline: Mon 5 p.m.</p>
+        </div>
+      </div>
+      <figcaption id="release-structure-original-caption">All four Gantts use the same 36-hour axis. Bars copy the retained proposed activities, including blocked proposals. Rust marks work beyond recorded availability; the vertical line retains the original deadline. Plotted work is not a record of completed testing.</figcaption>
+    </figure>
+  </section>
+
+  <section class="practice-trace-panel" id="release-structure-core-only" data-trace-panel="core-only" aria-labelledby="release-structure-core-only-heading">
+    <h4 id="release-structure-core-only-heading">Core release with reporting deferred: structure in time</h4>
+    <p class="practice-option-standing is-blocked">Blocked under the recorded basis</p>
+    <p>Removing reporting shortens integration to one hour and gives a 1 p.m. handoff. The unchanged absence of scope acceptance still blocks this proposal. A shorter Gantt does not establish agreement.</p>
+
+    <ul class="practice-option-blockers" aria-label="Requirements blocking this option">
+
+      <li><strong>SCOPE</strong> — Deferring reporting requires an accepted scope amendment</li>
+
+    </ul>
+
+    <figure class="practice-gantt" aria-labelledby="release-structure-core-only-caption">
+      <div class="practice-gantt-scroll" role="region" tabindex="0" aria-label="Core release with reporting deferred planned Gantt chart">
+        <div class="practice-gantt-chart">
+          <div class="practice-gantt-axis"><span>Activity / assigned resource</span><div><span style="--tick: 0%">Mon midnight</span><span style="--tick: 33.333333333333336%">Mon noon</span><span style="--tick: 66.66666666666667%">Tue midnight</span><span style="--tick: 100%">Tue noon</span></div></div>
+
+          <div class="practice-gantt-row" data-activity="primary-core-qa" data-actor="Existing qualified QA" data-start="0" data-end="420">
+            <div class="practice-gantt-label"><strong>Primary core QA</strong><span>Existing qualified QA · Monday 12 a.m.–7 a.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 33.333333333333336%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 66.66666666666667%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-work" style="--start: 0%; --span: 19.444444444444446%" aria-hidden="true"></span><span class="practice-gantt-cutoff" style="--cutoff: 47.22222222222222%" aria-hidden="true"></span></div>
+          </div>
+
+          <div class="practice-gantt-row" data-activity="independent-regression" data-actor="Existing qualified QA" data-start="420" data-end="660">
+            <div class="practice-gantt-label"><strong>Independent regression</strong><span>Existing qualified QA · Monday 7 a.m.–11 a.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 33.333333333333336%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 66.66666666666667%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-work" style="--start: 19.444444444444446%; --span: 11.11111111111111%" aria-hidden="true"></span><span class="practice-gantt-cutoff" style="--cutoff: 47.22222222222222%" aria-hidden="true"></span></div>
+          </div>
+
+          <div class="practice-gantt-row" data-activity="integration-qa" data-actor="Existing qualified QA" data-start="660" data-end="720">
+            <div class="practice-gantt-label"><strong>Core integration only</strong><span>Existing qualified QA · Monday 11 a.m.–12 p.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 33.333333333333336%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 66.66666666666667%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-work" style="--start: 30.555555555555557%; --span: 2.7777777777777777%" aria-hidden="true"></span><span class="practice-gantt-cutoff" style="--cutoff: 47.22222222222222%" aria-hidden="true"></span></div>
+          </div>
+
+          <div class="practice-gantt-row" data-activity="release-handoff" data-actor="Release owner" data-start="720" data-end="780">
+            <div class="practice-gantt-label"><strong>Complete handoff</strong><span>Release owner · Monday 12 p.m.–1 p.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 33.333333333333336%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 66.66666666666667%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-work" style="--start: 33.33333333333333%; --span: 2.7777777777777777%" aria-hidden="true"></span><span class="practice-gantt-cutoff" style="--cutoff: 47.22222222222222%" aria-hidden="true"></span></div>
+          </div>
+
+<p class="practice-gantt-cutoff-label">Original deadline: Mon 5 p.m.</p>
+        </div>
+      </div>
+      <figcaption id="release-structure-core-only-caption">All four Gantts use the same 36-hour axis. Bars copy the retained proposed activities, including blocked proposals. Rust marks work beyond recorded availability; the vertical line retains the original deadline. Plotted work is not a record of completed testing.</figcaption>
+    </figure>
+  </section>
+
+  <section class="practice-trace-panel" id="release-structure-extra-help" data-trace-panel="extra-help" aria-labelledby="release-structure-extra-help-heading">
+    <h4 id="release-structure-extra-help-heading">Full release with additional qualified QA: structure in time</h4>
+    <p class="practice-option-standing">Meets all recorded requirements</p>
+    <p>The separate qualified resource performs regression from 7–11 a.m. Existing QA can therefore perform integration/reporting from 7 a.m.–4 p.m. The owner’s separate one-hour handoff ends exactly at 5 p.m.</p>
+
+    <figure class="practice-gantt" aria-labelledby="release-structure-extra-help-caption">
+      <div class="practice-gantt-scroll" role="region" tabindex="0" aria-label="Full release with additional qualified QA planned Gantt chart">
+        <div class="practice-gantt-chart">
+          <div class="practice-gantt-axis"><span>Activity / assigned resource</span><div><span style="--tick: 0%">Mon midnight</span><span style="--tick: 33.333333333333336%">Mon noon</span><span style="--tick: 66.66666666666667%">Tue midnight</span><span style="--tick: 100%">Tue noon</span></div></div>
+
+          <div class="practice-gantt-row" data-activity="primary-core-qa" data-actor="Existing qualified QA" data-start="0" data-end="420">
+            <div class="practice-gantt-label"><strong>Primary core QA</strong><span>Existing qualified QA · Monday 12 a.m.–7 a.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 33.333333333333336%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 66.66666666666667%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-work" style="--start: 0%; --span: 19.444444444444446%" aria-hidden="true"></span><span class="practice-gantt-cutoff" style="--cutoff: 47.22222222222222%" aria-hidden="true"></span></div>
+          </div>
+
+          <div class="practice-gantt-row" data-activity="independent-regression" data-actor="Additional qualified QA" data-start="420" data-end="660">
+            <div class="practice-gantt-label"><strong>Independent regression</strong><span>Additional qualified QA · Monday 7 a.m.–11 a.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 33.333333333333336%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 66.66666666666667%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-work" style="--start: 19.444444444444446%; --span: 11.11111111111111%" aria-hidden="true"></span><span class="practice-gantt-cutoff" style="--cutoff: 47.22222222222222%" aria-hidden="true"></span></div>
+          </div>
+
+          <div class="practice-gantt-row" data-activity="integration-qa" data-actor="Existing qualified QA" data-start="420" data-end="960">
+            <div class="practice-gantt-label"><strong>Integration + reporting</strong><span>Existing qualified QA · Monday 7 a.m.–4 p.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 33.333333333333336%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 66.66666666666667%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-work" style="--start: 19.444444444444446%; --span: 25%" aria-hidden="true"></span><span class="practice-gantt-cutoff" style="--cutoff: 47.22222222222222%" aria-hidden="true"></span></div>
+          </div>
+
+          <div class="practice-gantt-row" data-activity="release-handoff" data-actor="Release owner" data-start="960" data-end="1020">
+            <div class="practice-gantt-label"><strong>Complete handoff</strong><span>Release owner · Monday 4 p.m.–5 p.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 33.333333333333336%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 66.66666666666667%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-work" style="--start: 44.44444444444444%; --span: 2.7777777777777777%" aria-hidden="true"></span><span class="practice-gantt-cutoff" style="--cutoff: 47.22222222222222%" aria-hidden="true"></span></div>
+          </div>
+
+<p class="practice-gantt-cutoff-label">Original deadline: Mon 5 p.m.</p>
+        </div>
+      </div>
+      <figcaption id="release-structure-extra-help-caption">All four Gantts use the same 36-hour axis. Bars copy the retained proposed activities, including blocked proposals. Rust marks work beyond recorded availability; the vertical line retains the original deadline. Plotted work is not a record of completed testing.</figcaption>
+    </figure>
+  </section>
+
+  <section class="practice-trace-panel" id="release-structure-later-release" data-trace-panel="later-release" aria-labelledby="release-structure-later-release-heading">
+    <h4 id="release-structure-later-release-heading">Full release on the proposed later date: structure in time</h4>
+    <p class="practice-option-standing is-blocked">Blocked under the recorded basis</p>
+    <p>The next recorded QA window permits integration/reporting on Tuesday, followed by a 10 a.m. handoff. The proposed Tuesday deadline remains unaccepted, so this schedule does not qualify.</p>
+
+    <ul class="practice-option-blockers" aria-label="Requirements blocking this option">
+
+      <li><strong>TIME</strong> — A later release requires acceptance of this exact proposed deadline</li>
+
+    </ul>
+
+    <figure class="practice-gantt" aria-labelledby="release-structure-later-release-caption">
+      <div class="practice-gantt-scroll" role="region" tabindex="0" aria-label="Full release on the proposed later date planned Gantt chart">
+        <div class="practice-gantt-chart">
+          <div class="practice-gantt-axis"><span>Activity / assigned resource</span><div><span style="--tick: 0%">Mon midnight</span><span style="--tick: 33.333333333333336%">Mon noon</span><span style="--tick: 66.66666666666667%">Tue midnight</span><span style="--tick: 100%">Tue noon</span></div></div>
+
+          <div class="practice-gantt-row" data-activity="primary-core-qa" data-actor="Existing qualified QA" data-start="0" data-end="420">
+            <div class="practice-gantt-label"><strong>Primary core QA</strong><span>Existing qualified QA · Monday 12 a.m.–7 a.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 33.333333333333336%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 66.66666666666667%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-work" style="--start: 0%; --span: 19.444444444444446%" aria-hidden="true"></span><span class="practice-gantt-cutoff" style="--cutoff: 47.22222222222222%" aria-hidden="true"></span></div>
+          </div>
+
+          <div class="practice-gantt-row" data-activity="independent-regression" data-actor="Existing qualified QA" data-start="420" data-end="660">
+            <div class="practice-gantt-label"><strong>Independent regression</strong><span>Existing qualified QA · Monday 7 a.m.–11 a.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 33.333333333333336%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 66.66666666666667%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-work" style="--start: 19.444444444444446%; --span: 11.11111111111111%" aria-hidden="true"></span><span class="practice-gantt-cutoff" style="--cutoff: 47.22222222222222%" aria-hidden="true"></span></div>
+          </div>
+
+          <div class="practice-gantt-row" data-activity="integration-qa" data-actor="Existing qualified QA" data-start="1440" data-end="1980">
+            <div class="practice-gantt-label"><strong>Integration + reporting</strong><span>Existing qualified QA · Tuesday 12 a.m.–9 a.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 33.333333333333336%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 66.66666666666667%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-work" style="--start: 66.66666666666666%; --span: 25%" aria-hidden="true"></span><span class="practice-gantt-cutoff" style="--cutoff: 47.22222222222222%" aria-hidden="true"></span></div>
+          </div>
+
+          <div class="practice-gantt-row" data-activity="release-handoff" data-actor="Release owner" data-start="1980" data-end="2040">
+            <div class="practice-gantt-label"><strong>Complete handoff</strong><span>Release owner · Tuesday 9 a.m.–10 a.m.</span></div>
+            <div class="practice-gantt-track"><span class="practice-gantt-gridline" style="--tick: 0%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 33.333333333333336%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 66.66666666666667%" aria-hidden="true"></span><span class="practice-gantt-gridline" style="--tick: 100%" aria-hidden="true"></span><span class="practice-gantt-bar is-work" style="--start: 91.66666666666666%; --span: 2.7777777777777777%" aria-hidden="true"></span><span class="practice-gantt-cutoff" style="--cutoff: 47.22222222222222%" aria-hidden="true"></span></div>
+          </div>
+
+<p class="practice-gantt-cutoff-label">Original deadline: Mon 5 p.m.</p>
+        </div>
+      </div>
+      <figcaption id="release-structure-later-release-caption">All four Gantts use the same 36-hour axis. Bars copy the retained proposed activities, including blocked proposals. Rust marks work beyond recorded availability; the vertical line retains the original deadline. Plotted work is not a record of completed testing.</figcaption>
+    </figure>
+  </section>
+
+  <p class="practice-structure-change"><strong>Change one fact.</strong> Primary QA precedes both regression and integration. Handoff follows integration and must also follow regression. With separate qualified help, regression and integration can overlap. If the helper’s qualification covers another build, the same bars remain but QUALIFICATION fails.</p>
+  <p class="practice-structure-source">The matrix and Gantt values are copied from the <a href="../../assets/use-cases/article-refresh/verified-2026-11-23/release/baseline.run.json">retained native case</a>. Inspect the <a href="../../assets/use-cases/article-refresh/verified-2026-11-23/release/wrongBuild.run.json">changed case</a> and <a href="../../assets/use-cases/article-refresh/verified-2026-11-23/release/verification.json">capture record</a>. The ontology illustration explains the authored concepts and relationships; the recorded facts and requirements determine the finding.</p>
+</section>
+
+<details class="disclosure practice-native-report">
+  <summary>Inspect the native release finding</summary>
 
 
 
@@ -159,18 +802,20 @@
   <figcaption><strong>Software delivery.</strong> Qualified additional QA is the only supplied baseline response meeting the requirements while preserving the original scope and date. Its usable work package and handoff timing are part of that finding. <a href="../../assets/use-cases/article-refresh/verified-2026-11-23/release/baseline.png">View full size</a></figcaption>
 </figure>
 
+</details>
 <p>The assessment establishes feasibility without ranking. Nina supplies the business preference for preserving scope and date within the expense boundary. She can explain why the response supports her proposal and where its vulnerability lies: any additional work or loss of available time needs reassessment.</p>
 
 <h2 id="change-one-fact">Change one fact and examine what stops working.</h2>
-<p>Shorten Rowan’s availability from 10 p.m. to 8 p.m. The relief repair fails because the cooking assignment still runs until 10. The coordinated repair remains feasible. The obligation to cover dinner has stayed fixed; the available capacity has changed.</p>
+<p>Shorten Rowan’s availability from 10 p.m. to 8:30 p.m., as in the retained changed case. The relief repair fails because the cooking assignment still runs until 10: its last 90 minutes are uncovered. The coordinated repair remains feasible. The obligation to cover dinner has stayed fixed; the available capacity has changed.</p>
 <p>Keep Nina’s $400 quote and four-hour package fixed, but change the helper’s qualification to another build. The additional-help response becomes blocked. Nominal hours cannot establish qualification for the required release, validation environment and assignment interval.</p>
+<p>That qualification change leaves the Gantt bars in exactly the same places. Accepting the core-only scope revision likewise changes the requirement finding without moving its bars. The schedule explains timing; the ontology and requirement checks explain whether that scheduled proposal is usable.</p>
 <p>These variations expose the transferable question: <strong>what makes this resource usable for this complete response?</strong> In the restaurant it includes covering the whole shift. In the release it includes qualification for the actual build and the ability to take the specified work. The applications give that question different records and checks.</p>
 <p>A proposed scope or deadline change has another meaning again: it changes the promise. Nina needs the relevant acceptance recorded before relying on a revised release. Inspecting a calculated option does not supply that agreement.</p>
 
 <h2 id="adapt-the-application">Reuse the reasoning and adapt the application.</h2>
-<p>Three kinds of reuse are involved. The <strong>decision pattern</strong> organizes the recovery question. The implemented <a href="../../articles/assessment-patterns/can-we-complete-the-commitment/index.html">commitment assessment</a> establishes which declared arrangements meet modeled obligations. An <strong>authored application</strong> supplies the domain’s inputs, candidate structure, requirements and report language.</p>
+<p>The <strong>decision pattern</strong> organizes the recovery question. The <strong>shared ontology</strong> identifies the reusable classes and relationships: complete options, requirements, checks, activities, resources, qualifications and intervals. The implemented <a href="../../articles/assessment-patterns/can-we-complete-the-commitment/index.html">commitment assessment</a> establishes which declared arrangements meet modeled obligations. An <strong>authored application</strong> specializes that structure with the domain’s inputs, work, rules and report language.</p>
 <p>A shorter availability window or a changed qualification can be assessed within these applications’ existing structures. A different service layout, employee catalog, set of transferable release tasks or dependency structure can require changes to the authored application. The restaurant example’s roster structure requires an adapted author profile and a reviewed release when those structural definitions change.</p>
-<p>This is the practical value of the shared pattern: it helps identify what the next application must represent. Restaurant qualifications, release qualifications, service positions and validation tasks each need their own meanings. Their relationships determine whether a complete recovery response works.</p>
+<p>This is the practical value of a decision structure: the next application can begin with the shared relationships and identify what it must specialize or extend. A hospital shift, maintenance window or review team may need the same resource–qualification–assignment structure, while adding different coverage, sequencing or authority rules. The domain supplies those meanings; the declared relationships and checks determine which complete responses meet its requirements.</p>
 
 <h2 id="apply-the-comparison">Bring the comparison to your own work.</h2>
 <p>Start with a commitment whose operating basis has changed. Before adapting an application, answer these questions:</p>

@@ -1,0 +1,78 @@
+{
+  "title": "Complete a commitment: shared decision structure",
+  "description": "A conceptual ontology for reading the two retained complete-a-commitment models. Core classes and relationships are shared; domain terms, facts and checks specialize them. This is the source for the illustrations, not an executable Decision Lab model.",
+  "template": { "id": "complete-a-commitment", "version": 1 },
+  "nodes": [
+    { "id": "requirement", "label": "Requirement" },
+    { "id": "check", "label": "Constraint / check" },
+    { "id": "option", "label": "Complete option" },
+    { "id": "scope", "label": "Qualification scope" },
+    { "id": "activity", "label": "Activity / assignment" },
+    { "id": "interval", "label": "Interval" },
+    { "id": "qualification", "label": "Qualification" },
+    { "id": "resource", "label": "Resource" },
+    { "id": "availability", "label": "Availability" }
+  ],
+  "relations": [
+    { "id": "requirement-check", "from": "requirement", "to": "check", "label": "implemented by" },
+    { "id": "check-option", "from": "check", "to": "option", "label": "evaluates" },
+    { "id": "option-activity", "from": "option", "to": "activity", "label": "contains" },
+    { "id": "activity-scope", "from": "activity", "to": "scope", "label": "requires" },
+    { "id": "activity-interval", "from": "activity", "to": "interval", "label": "occupies" },
+    { "id": "activity-resource", "from": "activity", "to": "resource", "label": "assigned to" },
+    { "id": "resource-qualification", "from": "resource", "to": "qualification", "label": "has" },
+    { "id": "qualification-scope", "from": "qualification", "to": "scope", "label": "covers" },
+    { "id": "resource-availability", "from": "resource", "to": "availability", "label": "has" },
+    { "id": "availability-interval", "from": "availability", "to": "interval", "label": "covers" }
+  ],
+  "domains": {
+    "roster": {
+      "title": "Restaurant: the shared structure, specialized",
+      "example": "Illustrated option: Bring in Rowan",
+      "nodes": {
+        "requirement": { "term": "Roster requirements", "facts": ["Eight mandatory rows"] },
+        "check": { "term": "Predicate / capacity check", "facts": ["Reads the complete option"] },
+        "option": { "term": "Complete roster repair", "facts": ["Bring in Rowan"] },
+        "scope": { "term": "Service role", "facts": ["Cook"] },
+        "activity": { "term": "Position assignment", "facts": ["Saturday Cook 2"] },
+        "interval": { "term": "Fixed service interval", "facts": ["Saturday 6–10 p.m."] },
+        "qualification": { "term": "Employee role record", "facts": ["Rowan qualified as cook"] },
+        "resource": { "term": "Employee", "facts": ["Rowan · capacity 1"] },
+        "availability": { "term": "Employee window", "facts": ["Saturday 6–10 p.m."] }
+      },
+      "checks": [
+        { "requirement": "QUALIFICATION", "id": "qualified-sat-dinner-cook-2", "meaning": "The assigned employee has the required role." },
+        { "requirement": "AVAILABILITY", "id": "available-sat-dinner-cook-2", "meaning": "The employee window covers the entire assignment." },
+        { "requirement": "CAPACITY", "id": "employee-capacity", "meaning": "Assignments respect each employee’s capacity." }
+      ],
+      "extensions": [
+        "Fixed service slots; whole-roster COVERAGE; employee REST and HOURS.",
+        "A change of employee keeps the slot’s interval fixed. All nine assignments are checked."
+      ]
+    },
+    "release": {
+      "title": "Software delivery: the same shared structure",
+      "example": "Illustrated option: Add qualified QA help",
+      "nodes": {
+        "requirement": { "term": "Release requirements", "facts": ["Nine mandatory rows"] },
+        "check": { "term": "Predicate / capacity check", "facts": ["Reads the complete option"] },
+        "option": { "term": "Complete release arrangement", "facts": ["Add qualified QA help"] },
+        "scope": { "term": "Build + environment", "facts": ["Current release validation"] },
+        "activity": { "term": "QA / handoff task", "facts": ["Independent regression"] },
+        "interval": { "term": "Proposed activity interval", "facts": ["Monday 7–11 a.m."] },
+        "qualification": { "term": "Scoped QA record", "facts": ["Build, environment, validity"] },
+        "resource": { "term": "QA resource / owner", "facts": ["External QA · capacity 1"] },
+        "availability": { "term": "Resource window", "facts": ["Monday 7–11 a.m."] }
+      },
+      "checks": [
+        { "requirement": "QUALIFICATION", "id": "qualified-independent-regression", "meaning": "The resource is qualified for this work and interval." },
+        { "requirement": "AVAILABILITY", "id": "available-independent-regression", "meaning": "The resource window covers the entire activity." },
+        { "requirement": "TIME", "id": "complete-by-deadline", "meaning": "The complete handoff meets the accepted deadline." }
+      ],
+      "extensions": [
+        "Activities have prerequisite relationships; scope or date changes require acceptance.",
+        "Primary QA precedes regression and integration. Handoff waits for both."
+      ]
+    }
+  }
+}

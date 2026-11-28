@@ -48,6 +48,9 @@
   .video-watch-layout { padding-bottom: 55px; }
   .video-metadata { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 24px; }
 }
+@media (max-width: 360px) {
+  .video-poster-title { max-width: 100%; margin-bottom: 44px; font-size: 1rem; }
+}
 @media (prefers-reduced-motion: reduce) {
   .video-play-icon { transition: none; }
 }
