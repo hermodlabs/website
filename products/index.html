@@ -15,13 +15,13 @@
 
 
   <title>Products | Hermod Labs</title>
-  <meta name="description" content="The Decision Lab CLI and SDK are in beta testing. We’re seeking application developers with real use cases. Tell us what you’re building.">
+  <meta name="description" content="Build decision assessments into your application with the Decision Lab CLI and SDK. Explore the integration responsibilities and join the developer beta with a real use case.">
 
   <link rel="canonical" href="https://hermodlabs.com/products/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Hermod Labs">
   <meta property="og:title" content="Products | Hermod Labs">
-  <meta property="og:description" content="The Decision Lab CLI and SDK are in beta testing. We’re seeking application developers with real use cases. Tell us what you’re building.">
+  <meta property="og:description" content="Build decision assessments into your application with the Decision Lab CLI and SDK. Explore the integration responsibilities and join the developer beta with a real use case.">
   <meta property="og:url" content="https://hermodlabs.com/products/">
   <meta property="og:image" content="https://hermodlabs.com/assets/hermod-wordmark.jpeg">
 
@@ -48,10 +48,10 @@
     <a href="../blog/index.html"><svg class="nav-icon nav-icon-blog" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
   <path d="M11 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6"/>
   <path d="m9 12 9-9 3 3-9 9-4 1 1-4Zm7-7 3 3"/>
-</svg><span>Blog</span></a><a href="../videos/index.html"><svg class="nav-icon nav-icon-videos" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-  <rect x="3" y="5" width="18" height="14" rx="2"/>
-  <path d="m10 9 5 3-5 3Z"/>
-</svg><span>Videos</span></a><a href="index.html" aria-current="page"><svg class="nav-icon nav-icon-products" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+</svg><span>Blog</span></a><a href="../use-cases/index.html"><svg class="nav-icon nav-icon-use-cases" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+  <rect x="3" y="7" width="18" height="14" rx="2"/>
+  <path d="M8 7V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v3M3 12a22 22 0 0 0 18 0m-12 3 2 2 4-4"/>
+</svg><span>Use Cases</span></a><a href="index.html" aria-current="page"><svg class="nav-icon nav-icon-products" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
   <rect x="3" y="4" width="18" height="16" rx="2"/>
   <path d="m7 9 3 3-3 3m6 0h4"/>
 </svg><span>Products</span></a><a href="../professional-services/index.html"><svg class="nav-icon nav-icon-professional-services" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
@@ -68,8 +68,8 @@
 <section class="page-hero wrap page-hero-with-cover" aria-labelledby="products-heading">
   <div class="page-hero-copy">
     <p class="eyebrow">Products / Developer tools for Decision Lab</p>
-    <h1 id="products-heading">Build your workflow.<br><em>Build your application.</em></h1>
-    <p class="lead">The Decision Lab CLI and SDK are in beta testing. We’re seeking application developers with real use cases to test the tools and help shape their development.</p>
+    <h1 id="products-heading">Build decision assessments<br><em>into your application.</em></h1>
+    <p class="lead">Use the Decision Lab CLI and SDK to run configured assessments and return findings to your own interface. The tools are in beta, and we’re looking for developers with a real use case.</p>
   </div>
   
   <figure class="page-hero-cover">
@@ -78,15 +78,28 @@
 
 </section>
 
-<section class="section wrap" aria-label="Developer tools in beta testing">
+<section class="section wrap" aria-labelledby="product-integration-heading">
+  <h2 id="product-integration-heading">What you build.<br><em>What Decision Lab calculates.</em></h2>
+  <div class="table-scroll product-responsibilities" role="region" tabindex="0" aria-label="Integration responsibilities">
+    <table class="comparison-table responsibility-table">
+      <caption>Responsibilities when integrating a configured assessment</caption>
+      <thead><tr><th scope="col">Your team provides</th><th scope="col">Decision Lab provides</th></tr></thead>
+      <tbody>
+        <tr><td>Domain definitions, requirements and case information</td><td>Execution of the configured assessment</td></tr>
+        <tr><td>Your interface and integrations</td><td>Calculated findings and supporting report data</td></tr>
+        <tr><td>Business approvals and operating actions</td><td>Results people can inspect before acting</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="product-authoring-note">Both code examples below start with an existing application definition. Creating that definition means specifying the domain and assessment requirements; the short API call shows how to run it. Updating case facts uses the existing application. Different requirements may require modifying and testing the application.</p>
   <p class="product-example-intro">Start with a configured review, supply the facts, and calculate the result. These examples use the same fictional shipment review: two arrangements meet its requirements, and the lowest-cost arrangement is preferred.</p>
   <div class="product-grid">
     <article class="product-card" id="decision-lab-cli" aria-labelledby="cli-heading">
       <p class="eyebrow">Beta testing</p>
-      <h2 class="product-heading" id="cli-heading"><svg class="service-step-icon" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <h3 class="product-heading" id="cli-heading"><svg class="service-step-icon" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
   <rect x="2.5" y="4" width="19" height="16" rx="2"/>
   <path d="m7 9 3 3-3 3m6 0h4"/>
-</svg><span>Decision Lab CLI</span></h2>
+</svg><span>Decision Lab CLI</span></h3>
       <p>Start a case, check its inputs, and save the calculated result. Use the same commands in your terminal, scripts, or automated workflows.</p>
       <figure class="product-code">
         <figcaption id="cli-code-label">Shell · initialize, validate, run</figcaption>
@@ -109,10 +122,10 @@ decision-lab run &#92;
     </article>
     <article class="product-card" id="decision-lab-sdk" aria-labelledby="sdk-heading">
       <p class="eyebrow">Beta testing</p>
-      <h2 class="product-heading" id="sdk-heading"><svg class="service-step-icon" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <h3 class="product-heading" id="sdk-heading"><svg class="service-step-icon" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
   <rect x="2.5" y="4" width="19" height="16" rx="2"/>
   <path d="m8 9-3 3 3 3m8-6 3 3-3 3m-3-7-2 8"/>
-</svg><span>Decision Lab SDK</span></h2>
+</svg><span>Decision Lab SDK</span></h3>
       <p>Open an app, supply a case, and request a report. Use the returned tables, checks, and schedule data in your own application.</p>
       <figure class="product-code">
         <figcaption id="sdk-code-label">run-shipment.mjs · Node.js</figcaption>
