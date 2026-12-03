@@ -17,17 +17,17 @@ document.querySelectorAll('[data-decision-lab-link]').forEach((link) => {
   }
 });
 
-const menuButton = document.querySelector('.menu-toggle');
+const menuButton = document.querySelector('.site-header__menu-toggle');
 const navigation = document.querySelector('.site-nav');
 
 if (menuButton && navigation) {
-  document.documentElement.classList.add('has-js');
+  document.documentElement.classList.add('site--enhanced');
   menuButton.hidden = false;
 
   const setMenu = (open) => {
     menuButton.setAttribute('aria-expanded', String(open));
     menuButton.querySelector('span').textContent = open ? '−' : '+';
-    navigation.classList.toggle('is-open', open);
+    navigation.classList.toggle('site-nav--open', open);
   };
 
   menuButton.addEventListener('click', () => {
@@ -47,7 +47,7 @@ if (menuButton && navigation) {
 
 // Native disclosures remain expanded without JavaScript. On smaller screens,
 // readers can open a compact outline without losing meaningful chapter titles.
-const readerDisclosures = [...document.querySelectorAll('.reader-nav-disclosure')];
+const readerDisclosures = [...document.querySelectorAll('.reader-toc__disclosure')];
 const compactReader = window.matchMedia('(max-width: 900px)');
 const setReaderNavigation = () => {
   readerDisclosures.forEach(details => { details.open = !compactReader.matches; });
@@ -62,13 +62,13 @@ readerDisclosures.forEach(details => {
 
 // A viewport threshold misses narrow columns beside navigation. Measure each
 // scroll region instead, and recheck when images, formulas, or layout resize.
-const scrollRegions = document.querySelectorAll('.gantt-scroll, .practice-gantt-scroll, .article-table-scroll, .blog-table-scroll, .blog-figure-scroll, .blog-equation, .model-chart-scroll, .ontology-graph-scroll, .table-scroll');
+const scrollRegions = document.querySelectorAll('.gantt-scroll, .practice-gantt__scroll, .article-table, .blog-table, .blog-figure__scroll, .math-block, .model-report__scroll, .ontology-graph__scroll, .o-table-scroll');
 scrollRegions.forEach((region, index) => {
   const existingHint = region.nextElementSibling;
-  let hint = existingHint?.matches('.gantt-scroll-hint, .blog-figure-hint, .model-chart-hint, .ontology-scroll-hint') ? existingHint : null;
+  let hint = existingHint?.matches('.gantt-figure__hint, .blog-figure__hint, .model-report__hint, .ontology-graph__hint') ? existingHint : null;
   if (!hint) {
     hint = document.createElement('p');
-    hint.textContent = region.matches('.blog-equation') ? 'Scroll to view the full formula ↔' : 'Scroll to view the full table ↔';
+    hint.textContent = region.matches('.math-block') ? 'Scroll to view the full formula ↔' : 'Scroll to view the full table ↔';
     region.after(hint);
   }
   hint.classList.add('scroll-hint');

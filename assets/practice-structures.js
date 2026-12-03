@@ -10,7 +10,7 @@ document.querySelectorAll('[data-practice-structure]').forEach(structure => {
     });
     panels.forEach(panel => { panel.hidden = panel.dataset.tracePanel !== id; });
     structure.querySelectorAll('[data-trace-column]').forEach(cell => {
-      cell.classList.toggle('is-selected', cell.dataset.traceColumn === id);
+      cell.classList.toggle('practice-basis__cell--selected', cell.dataset.traceColumn === id);
     });
     if (announce) {
       const control = controls.find(item => item.dataset.traceOption === id);
@@ -21,7 +21,7 @@ document.querySelectorAll('[data-practice-structure]').forEach(structure => {
     control.hidden = false;
     control.addEventListener('click', () => select(control.dataset.traceOption, true));
   });
-  structure.querySelectorAll('.practice-trace-fallback').forEach(link => { link.hidden = true; });
+  structure.querySelectorAll('.practice-trace__fallback').forEach(link => { link.hidden = true; });
   // A deep link to an option must reveal that option rather than a hidden panel.
   const fromHash = () => {
     const target = panels.find(panel => `#${panel.id}` === window.location.hash);
