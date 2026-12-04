@@ -104,8 +104,7 @@
 </svg><span>Decision Lab CLI</span></h3>
 
   <p>Initialize a case, validate its inputs, and save a result from your terminal or automated workflow.</p>
-<details class="disclosure offer-card__example">
-        <summary><span class="disclosure__label">View the CLI example</span></summary>
+<div class="offer-card__example">
         <figure class="product-code">
           <figcaption class="product-code__caption" id="cli-code-label">Shell · configured shipment application</figcaption>
           <pre class="product-code__pre" tabindex="0" role="region" aria-labelledby="cli-code-label"><code class="product-code__code language-shell"># Start with the app&#39;s sample shipment.
@@ -124,7 +123,7 @@ decision-lab run &#92;
   --case shipment.case.yaml &#92;
   --output shipment.run.json</code></pre>
         </figure>
-      </details>
+      </div>
       <a class="text-link" href="../videos/evaluation-campaign-python-cli/index.html">Watch the CLI walkthrough</a>
 </article>
 <article class="offer-card offer-card--product" id="decision-lab-sdk" aria-labelledby="sdk-heading">
@@ -136,8 +135,7 @@ decision-lab run &#92;
 </svg><span>Decision Lab SDK</span></h3>
 
   <p>Load an application and case, then use the returned checks, tables, and schedule data in your own interface.</p>
-<details class="disclosure offer-card__example">
-        <summary><span class="disclosure__label">View the SDK example</span></summary>
+<div class="offer-card__example">
         <figure class="product-code">
           <figcaption class="product-code__caption" id="sdk-code-label">run-shipment.mjs · Node.js · configured shipment application</figcaption>
           <pre class="product-code__pre" tabindex="0" role="region" aria-labelledby="sdk-code-label"><code class="product-code__code language-javascript">import { readFile, writeFile } from &#39;node:fs/promises&#39;;
@@ -165,13 +163,17 @@ try {
   await executor.close();
 }</code></pre>
         </figure>
-      </details>
+      </div>
       <a class="text-link" href="../videos/evaluation-campaign-sdk-report/index.html">Watch the SDK walkthrough</a>
 </article>
   </div>
   <aside class="application-proof product-examples__proof" id="products-application-example" aria-labelledby="products-application-heading">
     <h2 id="products-application-heading">Built with Decision Lab: Hermod.gg</h2>
     <p>Our League of Legends team-composition application turns a domain model into a purpose-built interface. <a class="text-link" href="https://hermod.gg/">Explore Hermod.gg</a>.</p>
+    <figure class="application-proof__figure" data-visual-role="evidence">
+      <img src="../assets/hermod-gg-composition.png" width="2836" height="776" loading="lazy" decoding="async" alt="Hermod.gg team composition view showing five champion picks on each side.">
+      <figcaption>Team composition in Hermod.gg, built using Decision Lab. Champion imagery © Riot Games.</figcaption>
+    </figure>
   </aside>
 
 </section>
