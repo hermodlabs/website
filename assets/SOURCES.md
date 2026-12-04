@@ -10,9 +10,11 @@ Collection guides retain current navigation and exact worked-case downloads. Red
 
 ## Brand and product images
 
+`services/development.svg` and `services/test-and-learn.svg` are original vector illustrations authored for the two service offerings, using the site's existing line style and purple/teal palette.
+
 The Hermod wordmark and symbol were reused from [hermodlabs.com](https://hermodlabs.com/). The site's typography, colors and spacing develop the same visual identity. `hermod-gg-composition.png` and `hermod-gg-contribution.png` are actual [Hermod.gg](https://hermod.gg/) product captures; champion imagery within them belongs to Riot Games.
 
-The current homepage hero and shipment landing page use the native registration comparison selected by `src/_data/articleUI.json`. They lead into the same Marketplace business story.
+The homepage shipment example and shipment landing page use the native registration comparison selected by `src/_data/articleUI.json`. They lead into the same Marketplace business story. The homepage hero plays the supplied shipment recording from the URL in `src/_data/videoLocations.json`; its extracted poster and English captions remain under `assets/videos/`.
 
 The Marketplace announcement introduces collection browsing with the unedited public-app grid in `blog/marketplace/introduction-2026-11-23/marketplace-collections.png`. Its independent receipt retains the published build manifest, catalog, inspected Order fulfillment collection and exact screenshot bytes. The existing shipment and gifting comparison keeps its own capture records. `src/_data/marketplaceIntro.json` selects the browsing image; no older screenshot or receipt was relabeled.
 
@@ -76,3 +78,7 @@ The Assessment Patterns reading companions reuse the newly captured shared-repor
 The gifting scenario has two business stories and one combined CLI-to-SDK continuation. They use the current Marketplace and independently built Handoff Desk captures identified at the top of this document. Each implementation retains its own definition and case scope. Setup, report navigation and exact case downloads are shared on the scenario hub.
 
 `use-cases/gift-kit-readiness/series-covers/{evidence,booking,handoff,continuation}.svg` are original editorial vector covers using the established gift-kit palette. They illustrate evidence scope, confirmation scope, recorded completion and native-case continuation. They are not application interfaces or independently evaluated findings.
+
+## Service process and evaluation planning illustrations
+
+`services/define-work.svg`, `services/build-review.svg`, and `services/ongoing-ownership.svg` are original native SVG illustrations for the shared service process. They depict an agreed scope and owner, review and revision, and continuing maintenance responsibilities. `pages/evaluation-planning.svg` is an original conceptual cover for the AI evaluation use case: a changed GPU booking prompts replanning against a release deadline. All four follow the site's existing purple and teal line style. They illustrate the authored work and scenario without adding measured findings, achieved schedules, or operating records.

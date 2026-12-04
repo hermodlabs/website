@@ -16,6 +16,7 @@
 
   <title>What does this evidence actually establish? | Hermod Labs</title>
   <meta name="description" content="Compare gift-kit fault diagnosis with shipment record checks to see why similar evidence problems can require different reasoning methods.">
+
   <meta name="author" content="Jonathan Nacionales">
 
   <link rel="canonical" href="https://hermodlabs.com/patterns-in-practice/what-does-this-evidence-actually-establish/">
@@ -41,7 +42,7 @@
   <script src="../../assets/form-request.js" defer></script>
 
 </head>
-<body>
+<body data-page-template="reader">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header o-container">
   <a class="brand" href="../../index.html" aria-label="Hermod Labs home"><img class="brand__image" src="../../assets/hermod-wordmark.jpeg" alt="Hermod Labs" width="1536" height="512"></a>
@@ -70,33 +71,50 @@
 
 
 
-<header class="reading-header o-container reading-header--practice">
-  <div class="reading-header__content">
-    
-    <nav class="breadcrumb" aria-label="Breadcrumb">
 
-  
-  <a href="../index.html">Patterns in Practice</a>
+
+
+
+
+
+<div class="page-intro-frame">
+<header class="page-hero o-container page-hero--illustrated page-hero--with-cover reading-header reading-header--practice" data-visual-role="orientation">
+  <div class="page-hero__copy reading-header__content ">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+
+
+<a href="../index.html">Patterns in Practice</a>
 
 </nav>
 
+
     <p class="eyebrow">Diagnose Before Correcting</p>
-    <h1 class="reading-header__title">What does this evidence actually establish?</h1>
-    <p class="reading-header__description">Compare gift-kit fault diagnosis with shipment record checks to see why similar evidence problems can require different reasoning methods.</p>
-    <ul class="practice-situations" aria-label="Situations compared">
+
+    <h1 class="page-hero__title reading-header__title">What does this evidence actually establish?</h1>
+    <p class="page-hero__lead reading-header__description">Compare gift-kit fault diagnosis with shipment record checks to see why similar evidence problems can require different reasoning methods.</p>
+
+
+<div class="page-hero__metadata"><ul class="practice-situations" aria-label="Situations compared">
 
       <li>Gift-kit diagnosis</li>
 
       <li>Shipment record checks</li>
 
     </ul>
-    <p class="reading-header__meta"><span class="article-author">Jonathan Nacionales</span> <span aria-hidden="true">·</span> 8 min read</p>
+    <p class="page-hero__meta reading-header__meta"><span class="article-author">Jonathan Nacionales</span> <span aria-hidden="true">·</span> 8 min read</p></div>
   </div>
+
+  <figure class="page-hero__cover reading-header__cover ">
+    <img class="page-hero__cover-image reading-header__cover-image " src="../../assets/articles/patterns/diagnose-before-correcting.svg" alt="Fixed observations feed several possible interpretations before a supported conclusion informs a separate correction choice." width="960" height="720" decoding="async">
+  </figure>
+
 </header>
+</div>
 <div class="o-container reader reader--practice">
 
   <aside class="reader__navigation" aria-label="Reading navigation">
-    <nav class="reader-toc" aria-labelledby="reader-toc-heading">
+
+<nav class="reader-toc" aria-labelledby="reader-toc-heading">
   <details class="disclosure reader-toc__disclosure" open>
     <summary><h2 class="disclosure__label" id="reader-toc-heading">On this page</h2></summary>
     <ol>
@@ -113,8 +131,9 @@
   </aside>
 
   <article class="reader__prose reader__prose--practice" aria-label="What does this evidence actually establish?">
-    <div class="reader__content"><p class="reader__lead">A promise of 120 usable gift kits by tomorrow and a revised shipment due by Friday both depend on evidence. An attractive next action can outrun what the available facts support. A $100 reprint might leave the kits unusable. A carrier confirmation might cover an earlier order. The useful question is specific: what does this evidence establish about the commitment we are trying to make?</p>
-<p>These fictional examples start from the <a href="../../articles/patterns/diagnose-before-correcting/index.html">Diagnose Before Correcting</a> pattern’s central concern: establish the problem before committing to a remedy. Comparing the situations shows where that concern requires different reasoning methods.</p>
+    <div class="reader__content">
+<p class="reader__lead"><strong>The claim you need to support determines how to assess the evidence.</strong> Gift-kit observations establish which faults need correction. A carrier record must cover the current shipment. Both can prevent a premature commitment, but they require different reasoning.</p>
+<p>These examples apply the <a href="../../articles/patterns/diagnose-before-correcting/index.html">Diagnose Before Correcting</a> pattern’s central concern: establish the problem before committing to a remedy.</p>
 
 <h2 id="start-with-the-claim">Start with the claim you need to support.</h2>
 <p>Sometimes we must interpret observations and identify which explanations remain possible. Sometimes we must compare a record’s explicit coverage with a current requirement. Calling both activities “checking evidence” can hide the distinction that determines the next action.</p>
@@ -191,14 +210,19 @@
 <p>Those answers determine whether the next useful step is diagnosis, a complete correction, genuine current confirmation or a legitimate revision to the operating basis followed by reassessment. The claim and its scope give each piece of evidence its role.</p>
 
 <aside class="practice-sources" aria-label="Sources for the worked examples">
+<details class="disclosure practice-deep-dive">
+  <summary>Sources, calculation records, and scope</summary>
   <p><strong>Sources and scope.</strong> The fictional <a href="../../assets/use-cases/article-refresh/verified-2026-11-23/gifting/baseline.case.json">gift-kit input file</a> preserves the rehearsal observations; its <a href="../../assets/use-cases/article-refresh/verified-2026-11-23/gifting/workflow.json">workflow definition</a> supplies the three-fault model. The <a href="../../assets/use-cases/article-refresh/verified-2026-11-23/shipping-sdk/shipping-developer-example.zip">CLI/SDK shipment source</a> and <a href="../../assets/use-cases/article-refresh/verified-2026-11-23/shipping-sdk/native-evidence.zip">native evidence archive</a> retain the changed-order inputs, record scope and recalculated findings. This is separate from the Marketplace registration workflow.</p>
   <p>The <a href="../../assets/use-cases/article-refresh/verified-2026-11-23/gifting/verification.json">gift-kit capture record</a> and <a href="../../assets/use-cases/article-refresh/verified-2026-11-23/shipping-sdk/verification.json">shipping SDK capture record</a> retain the original screenshot contexts. These assessments evaluate the supplied evidence and requirements; source authenticity and actual operational outcomes require their own support.</p>
+</details>
 </aside>
-</div>
-    
-    
-    
-    <footer class="reader__footer">
+
+    </div>
+
+
+
+
+<footer class="reader__footer">
 
   <section class="reader__related related-reading" aria-labelledby="related-reading-heading">
     <h2 id="related-reading-heading">Related reading</h2>

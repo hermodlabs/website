@@ -16,6 +16,7 @@
 
   <title>Is it worth paying to find out? | Hermod Labs</title>
   <meta name="description" content="Compare a shipment registration check with a payment-preference test to see how cost, timing and available responses determine the value of information.">
+
   <meta name="author" content="Jonathan Nacionales">
 
   <link rel="canonical" href="https://hermodlabs.com/patterns-in-practice/is-it-worth-paying-to-find-out/">
@@ -41,7 +42,7 @@
   <script src="../../assets/form-request.js" defer></script>
 
 </head>
-<body>
+<body data-page-template="reader">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header o-container">
   <a class="brand" href="../../index.html" aria-label="Hermod Labs home"><img class="brand__image" src="../../assets/hermod-wordmark.jpeg" alt="Hermod Labs" width="1536" height="512"></a>
@@ -70,33 +71,50 @@
 
 
 
-<header class="reading-header o-container reading-header--practice">
-  <div class="reading-header__content">
-    
-    <nav class="breadcrumb" aria-label="Breadcrumb">
 
-  
-  <a href="../index.html">Patterns in Practice</a>
+
+
+
+
+
+<div class="page-intro-frame">
+<header class="page-hero o-container page-hero--illustrated page-hero--with-cover reading-header reading-header--practice" data-visual-role="orientation">
+  <div class="page-hero__copy reading-header__content ">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+
+
+<a href="../index.html">Patterns in Practice</a>
 
 </nav>
 
+
     <p class="eyebrow">Investigate Before Acting</p>
-    <h1 class="reading-header__title">Is it worth paying to find out?</h1>
-    <p class="reading-header__description">Compare a shipment registration check with a payment-preference test to see how cost, timing and available responses determine the value of information.</p>
-    <ul class="practice-situations" aria-label="Situations compared">
+
+    <h1 class="page-hero__title reading-header__title">Is it worth paying to find out?</h1>
+    <p class="page-hero__lead reading-header__description">Compare a shipment registration check with a payment-preference test to see how cost, timing and available responses determine the value of information.</p>
+
+
+<div class="page-hero__metadata"><ul class="practice-situations" aria-label="Situations compared">
 
       <li>Shipment registration check</li>
 
       <li>Payment-preference test</li>
 
     </ul>
-    <p class="reading-header__meta"><span class="article-author">Jonathan Nacionales</span> <span aria-hidden="true">·</span> 7 min read</p>
+    <p class="page-hero__meta reading-header__meta"><span class="article-author">Jonathan Nacionales</span> <span aria-hidden="true">·</span> 7 min read</p></div>
   </div>
+
+  <figure class="page-hero__cover reading-header__cover ">
+    <img class="page-hero__cover-image reading-header__cover-image " src="../../assets/articles/patterns/investigate-before-acting.svg" alt="Act now is compared with a paid investigation whose possible reports lead to different timely responses." width="960" height="720" decoding="async">
+  </figure>
+
 </header>
+</div>
 <div class="o-container reader reader--practice">
 
   <aside class="reader__navigation" aria-label="Reading navigation">
-    <nav class="reader-toc" aria-labelledby="reader-toc-heading">
+
+<nav class="reader-toc" aria-labelledby="reader-toc-heading">
   <details class="disclosure reader-toc__disclosure" open>
     <summary><h2 class="disclosure__label" id="reader-toc-heading">On this page</h2></summary>
     <ol>
@@ -113,8 +131,9 @@
   </aside>
 
   <article class="reader__prose reader__prose--practice" aria-label="Is it worth paying to find out?">
-    <div class="reader__content"><p class="reader__lead">You can act now, or pay for an answer that might change your choice. A shipment registration check and a campaign preference test share that decision structure. In both, the information has to arrive while a useful response is still available.</p>
-<p>The <a href="../../articles/patterns/investigate-before-acting/index.html">Investigate Before Acting</a> pattern compares the complete investigation and its possible responses with the best supported choice now. These fictional examples show how its evidence, objective and operating limits change between applications.</p>
+    <div class="reader__content">
+<p class="reader__lead"><strong>Information is worth buying when its complete cost and timing improve on acting now.</strong> A shipment check can enable cheaper freight; a preference test can change a campaign. Neither helps if the useful response is already out of reach.</p>
+<p>These examples apply the <a href="../../articles/patterns/investigate-before-acting/index.html">Investigate Before Acting</a> pattern, comparing the whole investigation and its possible responses with the best supported choice now.</p>
 
 <h2 id="start-with-the-choice-now">Start with the best supported choice now.</h2>
 <p>Maya can reserve Backup freight for $6,000 without buying another check. Leah can choose a small invoiced growth campaign with $8,000 expected contribution under the supplied assumptions. Those are the outside options each investigation has to improve on after its fee and delay.</p>
@@ -170,10 +189,13 @@
 <p>Now change only the time it takes to learn. A shipment check leaving the response ready at 3 p.m. misses noon. A four-day preference test misses the day-three campaign cutoff. Choosing now is preferred in each case: the relevant response window has closed.</p>
 <p>Operating conditions remain part of the comparison after the fee and delay. A favorable growth signal cannot supply missing delivery capacity. A registration estimate cannot waive Direct’s confirmation requirement.</p>
 
+<details class="disclosure practice-deep-dive">
+  <summary>How the implementations, evidence, and objectives differ</summary>
 <h2 id="adapt-the-evidence-and-objective">Adapt the evidence, objective and operating responses.</h2>
 <p>The shipment report and growth interface are different implementations of the approach. Python supplies the shipment estimator, orchestration and presentation; authored Decision Lab apps assess operating eligibility and information value. The growth workflow exposes its learning comparison alongside its operating findings.</p>
 <p>A shipment confirmation has a declared scope and currency. A favorable preference signal can still occur when customer response is weak. Moving the pattern between domains requires explicit meanings for reports, supported numerical premises, complete responses and the objective used to compare consequences.</p>
 <p>The Python application’s review of numerical premises is its own policy. It authenticates neither registration records nor people. If the estimate is unsupported, its learning comparison can remain unassessed while the independent planning finding stays available. Growth likewise retains its operating comparison when optional probability assumptions are missing.</p>
+</details>
 
 <h2 id="bring-your-investigation">Bring your proposed investigation into the comparison.</h2>
 <p>Start with an optional investigation that could change a consequential choice. Identify:</p>
@@ -187,14 +209,19 @@
 <p>The <a href="../../articles/assessment-patterns/what-is-a-question-worth/index.html">information-value assessment</a> can then compare the whole investigation-and-response alternative with acting now. Its result supports a particular investigation under particular assumptions. A purchase decision still needs the responsible person’s judgment about that basis and objective.</p>
 
 <aside class="practice-sources" aria-label="Sources for the worked examples">
+<details class="disclosure practice-deep-dive">
+  <summary>Sources, calculation records, and scope</summary>
   <p><strong>Sources and scope.</strong> These are fictional demonstrations with explicit numerical premises. The <a href="../../assets/use-cases/shipment-readiness/readiness-learning/README.md">Python shipment notes</a> identify the estimator and authored apps; the <a href="../../assets/use-cases/shipment-readiness/readiness-learning/reports/timely/report.html">retained report</a> preserves the generated finding. Its numerical basis is separate from the Marketplace shipment workflow’s hypothetical 50/50, perfect-verification example. The <a href="../../assets/use-cases/article-refresh/verified-2026-11-23/growth/timely.run.json">payment-preference native case</a> retains the hypothetical signal probabilities and complete campaign responses.</p>
   <p>The <a href="../../assets/use-cases/shipment-readiness/readiness-learning/verification.json">Python report capture record</a> and <a href="../../assets/use-cases/article-refresh/verified-2026-11-23/growth/verification.json">growth capture record</a> identify the reused screenshots and their original contexts. Expected improvements are conditional calculations; the examples establish no actual supplier prediction quality, customer demand or realized return.</p>
+</details>
 </aside>
-</div>
-    
-    
-    
-    <footer class="reader__footer">
+
+    </div>
+
+
+
+
+<footer class="reader__footer">
 
   <section class="reader__related related-reading" aria-labelledby="related-reading-heading">
     <h2 id="related-reading-heading">Related reading</h2>

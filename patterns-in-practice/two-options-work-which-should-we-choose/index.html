@@ -16,6 +16,7 @@
 
   <title>Two options work. Which should we choose? | Hermod Labs</title>
   <meta name="description" content="Compare roster stability and payroll with shipment cost priorities to see why feasibility, preference and the final choice are separate judgments.">
+
   <meta name="author" content="Jonathan Nacionales">
 
   <link rel="canonical" href="https://hermodlabs.com/patterns-in-practice/two-options-work-which-should-we-choose/">
@@ -41,7 +42,7 @@
   <script src="../../assets/form-request.js" defer></script>
 
 </head>
-<body>
+<body data-page-template="reader">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header o-container">
   <a class="brand" href="../../index.html" aria-label="Hermod Labs home"><img class="brand__image" src="../../assets/hermod-wordmark.jpeg" alt="Hermod Labs" width="1536" height="512"></a>
@@ -70,33 +71,50 @@
 
 
 
-<header class="reading-header o-container reading-header--practice">
-  <div class="reading-header__content">
-    
-    <nav class="breadcrumb" aria-label="Breadcrumb">
 
-  
-  <a href="../index.html">Patterns in Practice</a>
+
+
+
+
+
+<div class="page-intro-frame">
+<header class="page-hero o-container page-hero--illustrated page-hero--with-cover reading-header reading-header--practice" data-visual-role="orientation">
+  <div class="page-hero__copy reading-header__content ">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+
+
+<a href="../index.html">Patterns in Practice</a>
 
 </nav>
 
+
     <p class="eyebrow">Make a Bounded Commitment</p>
-    <h1 class="reading-header__title">Two options work. Which should we choose?</h1>
-    <p class="reading-header__description">Compare roster stability and payroll with shipment cost priorities to see why feasibility, preference and the final choice are separate judgments.</p>
-    <ul class="practice-situations" aria-label="Situations compared">
+
+    <h1 class="page-hero__title reading-header__title">Two options work. Which should we choose?</h1>
+    <p class="page-hero__lead reading-header__description">Compare roster stability and payroll with shipment cost priorities to see why feasibility, preference and the final choice are separate judgments.</p>
+
+
+<div class="page-hero__metadata"><ul class="practice-situations" aria-label="Situations compared">
 
       <li>Roster stability and payroll</li>
 
       <li>Shipment cost priorities</li>
 
     </ul>
-    <p class="reading-header__meta"><span class="article-author">Jonathan Nacionales</span> <span aria-hidden="true">·</span> 7 min read</p>
+    <p class="page-hero__meta reading-header__meta"><span class="article-author">Jonathan Nacionales</span> <span aria-hidden="true">·</span> 7 min read</p></div>
   </div>
+
+  <figure class="page-hero__cover reading-header__cover ">
+    <img class="page-hero__cover-image reading-header__cover-image " src="../../assets/articles/patterns/make-a-bounded-commitment.svg" alt="Three complete arrangements are examined against the same obligations; two pass and one remains blocked." width="960" height="720" decoding="async">
+  </figure>
+
 </header>
+</div>
 <div class="o-container reader reader--practice">
 
   <aside class="reader__navigation" aria-label="Reading navigation">
-    <nav class="reader-toc" aria-labelledby="reader-toc-heading">
+
+<nav class="reader-toc" aria-labelledby="reader-toc-heading">
   <details class="disclosure reader-toc__disclosure" open>
     <summary><h2 class="disclosure__label" id="reader-toc-heading">On this page</h2></summary>
     <ol>
@@ -113,13 +131,17 @@
   </aside>
 
   <article class="reader__prose reader__prose--practice" aria-label="Two options work. Which should we choose?">
-    <div class="reader__content"><p class="reader__lead">Two workable responses can leave a manager with a harder question: which trade-off should we accept? A restaurant can restore its published roster with less disruption or less payroll. A shipment can use a cheaper provider once the evidence supports using it. Both comparisons need a clear account of what qualifies and what should take priority.</p>
-<p>The <a href="../../articles/patterns/make-a-bounded-commitment/index.html">Make a Bounded Commitment</a> pattern starts with complete proposals and explicit operating limits. These fictional examples examine the preference comparison that can follow: how to distinguish a change in priorities from a change in which proposals are feasible.</p>
+    <div class="reader__content">
+<p class="reader__lead"><strong>A different preferred plan can have two different causes: changed priorities or new evidence.</strong> Elena can favor roster stability over lower payroll. Maya can favor cheaper freight after confirmation makes it eligible. Explaining the cause makes each choice easier to justify.</p>
+<p>These examples extend the <a href="../../articles/patterns/make-a-bounded-commitment/index.html">Make a Bounded Commitment</a> pattern: establish which complete proposals qualify, then compare their consequences.</p>
 
+<details class="disclosure practice-deep-dive">
+  <summary>What feasible, preferred, chosen, and unranked mean</summary>
 <h2 id="separate-feasible-preferred-and-chosen">Separate feasible, preferred and chosen.</h2>
 <p>A feasible proposal meets the declared requirements under the accepted operating basis. A preferred proposal compares favorably with the other feasible proposals under a declared policy. The chosen proposal is the one a responsible person authorizes. A calculation can support that choice without making the commitment for them.</p>
 <p>Those distinctions matter when a result changes. A different priority can favor a different feasible option. New evidence can instead admit an option that previously lacked support. The final label may look similar, but the reasons require different explanations.</p>
 <p>An assessment can also establish feasibility without applying a ranking policy. “Unranked” does not mean that every option is equally good. It means that this assessment has not compared their desirability. A tie is a separate result: the declared criteria leave the compared proposals equal.</p>
+</details>
 
 <h2 id="one-roster-two-defensible-priorities">One roster, two defensible priorities.</h2>
 <p>In the restaurant roster example, Elena must repair a published week after Nora’s cancellation. The four supplied repairs face the same qualification, availability, coverage, rest, hours and non-overlap requirements, with an $856 remaining-payroll limit. Two complete repairs qualify when Rowan is available for the full 6–10 p.m. shift.</p>
@@ -177,10 +199,13 @@
 </div>
 <p>A preference cannot repair a failed requirement. If Rowan is available only until 8 p.m., the full-shift relief repair becomes ineligible however strongly Elena values stability. Direct’s attractive price likewise cannot substitute for its required confirmation.</p>
 
+<details class="disclosure practice-deep-dive">
+  <summary>How to define a comparison policy for another situation</summary>
 <h2 id="adapt-the-policy-without-hiding-the-conditions">Adapt the policy without hiding the conditions.</h2>
 <p>The reusable structure is to establish the qualifying proposals and then compare their consequences. The domain supplies the meaning of both steps. Changed published positions matter to this roster; quoted shipment expense matters to this freight comparison.</p>
 <p>A priority order is one way to express a policy. It does not imply that every consequence has been converted into money. If a different situation needs a weighted trade-off, its exchange rates need their own justification. If the criteria leave a tie, retain it until an explicit further policy or human decision resolves it.</p>
 <p>The findings concern the supplied complete proposals and accepted facts. They do not prove that no better unmodeled roster or carrier arrangement exists. A change to availability, scope, quotes or other operating facts calls for reassessment before relying on an earlier preference.</p>
+</details>
 
 <h2 id="make-the-result-auditable">Make the result explainable to the person choosing.</h2>
 <p>Before adapting the <a href="../../articles/assessment-patterns/which-feasible-option-should-we-prefer/index.html">preference assessment</a> to another situation, make four things explicit:</p>
@@ -193,14 +218,19 @@
 <p>The useful explanation connects the outcome to its cause. Elena can say that stability justified the extra payroll. Maya can say that current confirmation made the cheaper shipment eligible. Each can then make the final commitment with the relevant trade-off visible.</p>
 
 <aside class="practice-sources" aria-label="Sources for the worked examples">
+<details class="disclosure practice-deep-dive">
+  <summary>Sources, calculation records, and scope</summary>
   <p><strong>Sources and scope.</strong> These fictional demonstrations retain the <a href="../../assets/use-cases/article-refresh/verified-2026-11-23/restaurant/stability.run.json">stability-first roster case</a>, <a href="../../assets/use-cases/article-refresh/verified-2026-11-23/restaurant/cost.run.json">cost-first roster case</a> and <a href="../../assets/use-cases/article-refresh/verified-2026-11-23/shipment/registered.run.json">registered shipment case with its cost-first policy</a>. The shipping comparison introduces no alternative priority policy.</p>
   <p>The <a href="../../assets/use-cases/article-refresh/verified-2026-11-23/restaurant/verification.json">roster capture record</a> and <a href="../../assets/use-cases/article-refresh/verified-2026-11-23/shipment/verification.json">shipment capture record</a> document the original screenshots. Their findings support the stated comparisons; authorization and operational execution remain separate actions.</p>
+</details>
 </aside>
-</div>
-    
-    
-    
-    <footer class="reader__footer">
+
+    </div>
+
+
+
+
+<footer class="reader__footer">
 
   <section class="reader__related related-reading" aria-labelledby="related-reading-heading">
     <h2 id="related-reading-heading">Related reading</h2>

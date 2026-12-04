@@ -16,6 +16,7 @@
 
   <title>What can we still deliver when capacity disappears? | Hermod Labs</title>
   <meta name="description" content="See restaurant staffing and software delivery as specializations of the same decision structure, from requirements and options to matching schedules.">
+
   <meta name="author" content="Jonathan Nacionales">
 
   <link rel="canonical" href="https://hermodlabs.com/patterns-in-practice/when-capacity-disappears/">
@@ -42,7 +43,7 @@
   <script src="../../assets/practice-structures.js" defer></script>
 
 </head>
-<body>
+<body data-page-template="reader">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header o-container">
   <a class="brand" href="../../index.html" aria-label="Hermod Labs home"><img class="brand__image" src="../../assets/hermod-wordmark.jpeg" alt="Hermod Labs" width="1536" height="512"></a>
@@ -71,33 +72,50 @@
 
 
 
-<header class="reading-header o-container reading-header--practice">
-  <div class="reading-header__content">
-    
-    <nav class="breadcrumb" aria-label="Breadcrumb">
 
-  
-  <a href="../index.html">Patterns in Practice</a>
+
+
+
+
+
+<div class="page-intro-frame">
+<header class="page-hero o-container page-hero--illustrated page-hero--with-cover reading-header reading-header--practice" data-visual-role="orientation">
+  <div class="page-hero__copy reading-header__content ">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+
+
+<a href="../index.html">Patterns in Practice</a>
 
 </nav>
 
+
     <p class="eyebrow">Repair a Disrupted Commitment</p>
-    <h1 class="reading-header__title">What can we still deliver when capacity disappears?</h1>
-    <p class="reading-header__description">See restaurant staffing and software delivery as specializations of the same decision structure, from requirements and options to matching schedules.</p>
-    <ul class="practice-situations" aria-label="Situations compared">
+
+    <h1 class="page-hero__title reading-header__title">What can we still deliver when capacity disappears?</h1>
+    <p class="page-hero__lead reading-header__description">See restaurant staffing and software delivery as specializations of the same decision structure, from requirements and options to matching schedules.</p>
+
+
+<div class="page-hero__metadata"><ul class="practice-situations" aria-label="Situations compared">
 
       <li>Restaurant staffing</li>
 
       <li>Software delivery</li>
 
     </ul>
-    <p class="reading-header__meta"><span class="article-author">Jonathan Nacionales</span> <span aria-hidden="true">·</span> 14 min read</p>
+    <p class="page-hero__meta reading-header__meta"><span class="article-author">Jonathan Nacionales</span> <span aria-hidden="true">·</span> 14 min read</p></div>
   </div>
+
+  <figure class="page-hero__cover reading-header__cover ">
+    <img class="page-hero__cover-image reading-header__cover-image " src="../../assets/articles/patterns/repair-a-disrupted-commitment.svg" alt="A disrupted original plan branches into a repair preserving the promise and a response requiring an accepted revision." width="960" height="720" decoding="async">
+  </figure>
+
 </header>
+</div>
 <div class="o-container reader reader--practice">
 
   <aside class="reader__navigation" aria-label="Reading navigation">
-    <nav class="reader-toc" aria-labelledby="reader-toc-heading">
+
+<nav class="reader-toc" aria-labelledby="reader-toc-heading">
   <details class="disclosure reader-toc__disclosure" open>
     <summary><h2 class="disclosure__label" id="reader-toc-heading">On this page</h2></summary>
     <ol>
@@ -114,12 +132,15 @@
   </aside>
 
   <article class="reader__prose reader__prose--practice" aria-label="What can we still deliver when capacity disappears?">
-    <div class="reader__content"><p class="reader__lead">A cook becomes unavailable before the weekend. A software team discovers that its remaining quality assurance work exceeds its qualified capacity. Both teams have already made a promise. Both need an answer to the same immediate question: <strong>what can we still deliver?</strong></p>
-<p>The <a href="../../articles/patterns/repair-a-disrupted-commitment/index.html">Repair a Disrupted Commitment</a> pattern gives these situations a common starting point: retain the original obligation, supply complete recovery responses, and examine their consequences. Underneath the different vocabulary is the same decision structure: <strong>requirements check complete options made up of work assignments whose resources, qualifications and availability are examined together.</strong></p>
+    <div class="reader__content">
+<p class="reader__lead"><strong>A recovery plan has to account for the whole promise.</strong> A restaurant can cover a cancelled shift by coordinating several staff moves; a software team can preserve its release by adding qualified help. Fixing the immediate gap is useful only when the complete response still meets the requirements.</p>
+<p>These examples apply the <a href="../../articles/patterns/repair-a-disrupted-commitment/index.html">Repair a Disrupted Commitment</a> pattern: keep the original obligation visible and compare complete recovery plans.</p>
 
 <h2 id="keep-the-promise-visible">Keep the original promise in the comparison.</h2>
 <p>For restaurant manager Elena, the obligation is to cover the nine remaining roster positions across Friday, Saturday and Sunday. Nora cannot work Saturday’s 6–10 p.m. cooking shift. A supplied repair may restore Saturday service while leaving a gap on Sunday.</p>
 <p>For release owner Nina, the obligation is to deliver core functionality and reporting by the original 5 p.m. cutoff. Remaining QA needs twelve hours for core and eight for reporting. Existing qualified capacity supplies sixteen hours. Deferring reporting reduces the workload and changes what the customer will receive.</p>
+<details class="disclosure practice-deep-dive">
+  <summary>How the staffing and release models share one structure</summary>
 <div class="practice-ontology" aria-labelledby="shared-structure-heading">
   <div class="practice-ontology__core">
     <h3 id="shared-structure-heading">One core, two specializations.</h3>
@@ -163,6 +184,7 @@
 <p>The restaurant’s fixed service intervals make it a simpler timing case. The release extends the common structure with relationships between activities: some work must finish before other work starts, and handoff must wait for both testing branches. Restaurant staffing contributes its own coverage and employee rules. <strong>These are two specializations of a shared structure, with different additions.</strong></p>
 <p>Read each example in three connected views: <strong>the basis matrix shows which requirements each option satisfies; the ontology illustration shows what those requirements are about; the Gantt chart shows the same option’s assignments in time.</strong> Classes and relationships give the facts their meaning. The recorded facts and declared requirements then determine which supplied options qualify.</p>
 <p>The two ontology illustrations use identical core class labels, arrow relationships and layouts. Domain terms and example facts sit underneath. Both are generated from <a href="../../assets/patterns-in-practice/decision-structure.json">one shared ontology definition</a>, so their common structure can be inspected directly.</p>
+</details>
 
 <h2 id="follow-the-roster">Restaurant staffing: follow every connected move.</h2>
 <p>The restaurant application supplies four complete repairs. With relief cook Rowan available until 10 p.m., two meet the requirements: relief coverage and a coordinated repair using existing staff.</p>
@@ -812,10 +834,13 @@
 <p>These variations expose the transferable question: <strong>what makes this resource usable for this complete response?</strong> In the restaurant it includes covering the whole shift. In the release it includes qualification for the actual build and the ability to take the specified work. The applications give that question different records and checks.</p>
 <p>A proposed scope or deadline change has another meaning again: it changes the promise. Nina needs the relevant acceptance recorded before relying on a revised release. Inspecting a calculated option does not supply that agreement.</p>
 
+<details class="disclosure practice-deep-dive">
+  <summary>What changes when you adapt the application</summary>
 <h2 id="adapt-the-application">Reuse the reasoning and adapt the application.</h2>
 <p>The <strong>decision pattern</strong> organizes the recovery question. The <strong>shared ontology</strong> identifies the reusable classes and relationships: complete options, requirements, checks, activities, resources, qualifications and intervals. The implemented <a href="../../articles/assessment-patterns/can-we-complete-the-commitment/index.html">commitment assessment</a> establishes which declared arrangements meet modeled obligations. An <strong>authored application</strong> specializes that structure with the domain’s inputs, work, rules and report language.</p>
 <p>A shorter availability window or a changed qualification can be assessed within these applications’ existing structures. A different service layout, employee catalog, set of transferable release tasks or dependency structure can require changes to the authored application. The restaurant example’s roster structure requires an adapted author profile and a reviewed release when those structural definitions change.</p>
 <p>This is the practical value of a decision structure: the next application can begin with the shared relationships and identify what it must specialize or extend. A hospital shift, maintenance window or review team may need the same resource–qualification–assignment structure, while adding different coverage, sequencing or authority rules. The domain supplies those meanings; the declared relationships and checks determine which complete responses meet its requirements.</p>
+</details>
 
 <h2 id="apply-the-comparison">Bring the comparison to your own work.</h2>
 <p>Start with a commitment whose operating basis has changed. Before adapting an application, answer these questions:</p>
@@ -829,14 +854,19 @@
 <p>Inspect the retained <a href="../../assets/use-cases/article-refresh/verified-2026-11-23/restaurant/baseline.case.json">restaurant roster inputs</a> and <a href="../../assets/use-cases/article-refresh/verified-2026-11-23/release/baseline.case.json">software release inputs</a>. Their capture records below identify the compared situations and supporting findings.</p>
 
 <aside class="practice-sources" aria-label="Sources for the worked examples">
+<details class="disclosure practice-deep-dive">
+  <summary>Sources, calculation records, and scope</summary>
   <p><strong>Sources and scope.</strong> These are fictional authored cases, with retained native Decision Lab screenshots. They compare supplied candidates under declared conditions. The images retain their original applications and findings.</p>
   <p>The <a href="../../assets/use-cases/article-refresh/verified-2026-11-23/restaurant/verification.json">restaurant capture record</a> identifies workflow 1.9.0, its build and cases. The <a href="../../assets/use-cases/article-refresh/verified-2026-11-23/release/verification.json">release capture record</a> identifies workflow 1.2.0 and its cases. The retained inputs and calculation records preserve the source basis for these bounded comparisons.</p>
+</details>
 </aside>
-</div>
-    
-    
-    
-    <footer class="reader__footer">
+
+    </div>
+
+
+
+
+<footer class="reader__footer">
 
   <section class="reader__related related-reading" aria-labelledby="related-reading-heading">
     <h2 id="related-reading-heading">Related reading</h2>

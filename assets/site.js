@@ -60,6 +60,44 @@ readerDisclosures.forEach(details => {
   });
 });
 
+// Preserve links into optional technical detail, including nested disclosures.
+const revealAnchor = () => {
+  let id;
+  try { id = decodeURIComponent(window.location.hash.slice(1)); } catch { return; }
+  const target = id && document.getElementById(id);
+  if (!target) return;
+  let revealed = false;
+  for (let parent = target.parentElement; parent; parent = parent.parentElement) {
+    if (parent instanceof HTMLDetailsElement && !parent.open) {
+      parent.open = true;
+      revealed = true;
+    }
+  }
+  if (revealed) requestAnimationFrame(() => target.scrollIntoView());
+};
+revealAnchor();
+window.addEventListener('hashchange', revealAnchor);
+document.addEventListener('click', event => {
+  const link = event.target.closest('a[href]');
+  if (!link) return;
+  const target = new URL(link.href, document.baseURI);
+  if (target.origin === location.origin && target.pathname === location.pathname
+    && target.search === location.search && target.hash === location.hash) requestAnimationFrame(revealAnchor);
+});
+
+// Printed copies include optional examples and their supporting records.
+let printDisclosures;
+window.addEventListener('beforeprint', () => {
+  if (printDisclosures) return;
+  printDisclosures = [...document.querySelectorAll('details.disclosure:not([open])')];
+  printDisclosures.forEach(details => { details.open = true; });
+});
+window.addEventListener('afterprint', () => {
+  if (!printDisclosures) return;
+  printDisclosures.forEach(details => { details.open = false; });
+  printDisclosures = undefined;
+});
+
 // A viewport threshold misses narrow columns beside navigation. Measure each
 // scroll region instead, and recheck when images, formulas, or layout resize.
 const scrollRegions = document.querySelectorAll('.gantt-scroll, .practice-gantt__scroll, .article-table, .blog-table, .blog-figure__scroll, .math-block, .model-report__scroll, .ontology-graph__scroll, .o-table-scroll');

@@ -5,34 +5,8 @@
 @layer components {
 /* Blog components and responsive variants. */
 
-.page-hero--blog .lead a {
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-
 .blog-list-heading {
   margin-bottom: 48px;
-}
-
-.blog-posts__grid .reading-card--blog {
-  padding: 24px 0 0;
-  border: 0;
-  border-top: 2px solid var(--ink);
-}
-
-.blog-posts__grid .reading-card__meta {
-  justify-content: flex-start;
-  gap: 6px 10px;
-  font-size: .875rem;
-}
-
-.blog-posts__grid .reading-card__title {
-  font-size: clamp(26px, 3vw, 36px);
-  line-height: 1.2;
-}
-
-.blog-posts__grid .reading-card__description {
-  font-size: 17px;
 }
 
 .recent-posts > .o-container {
@@ -53,83 +27,11 @@
   container: blog-feature / inline-size;
 }
 
-.reading-card--featured {
-  display: grid;
-  gap: 28px;
-}
-
-.reading-card--featured > .reading-card__media {
-  margin-bottom: 0;
-}
-
-.reading-card--featured .reading-card__blog-content {
-  align-self: center;
-}
-
-.blog-editorial .reading-card__meta {
-  justify-content: flex-start;
-  gap: 6px 10px;
-  font-size: 12px;
-}
-
-.reading-card--featured .reading-card__title {
-  font-size: clamp(30px, calc(24px + 1.5cqi), 44px);
-  line-height: 1.12;
-  letter-spacing: -.045em;
-  text-wrap: pretty;
-}
-
-.reading-card--featured .reading-card__description {
-  font-size: 17px;
-  line-height: 1.65;
-  max-width: 44ch;
-}
-
 .blog-editorial__supporting {
   display: grid;
   gap: 24px;
   align-items: start;
   min-width: 0;
-}
-
-.blog-editorial__supporting .reading-card {
-  padding: 24px;
-}
-
-.blog-editorial__supporting .reading-card__meta {
-  margin-bottom: 14px;
-}
-
-.blog-editorial__supporting .reading-card__title {
-  margin-bottom: 12px;
-  text-wrap: pretty;
-}
-
-.blog-editorial__supporting .reading-card__description {
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
-  overflow: hidden;
-  margin-bottom: 18px;
-}
-
-@container blog-feature (min-width: 640px) {
-  .reading-card--featured:has(.reading-card__blog-media) {
-    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
-    gap: 32px;
-  }
-
-  .reading-card--featured .reading-card__blog-content {
-    grid-column: 1;
-    grid-row: 1;
-  }
-
-  .reading-card--featured .reading-card__blog-media {
-    grid-column: 2;
-    grid-row: 1;
-    align-self: center;
-  }
-
 }
 
 @container blog-section (min-width: 600px) {
