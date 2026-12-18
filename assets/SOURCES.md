@@ -14,7 +14,11 @@ Collection guides retain current navigation and exact worked-case downloads. Red
 
 The Hermod wordmark and symbol were reused from [hermodlabs.com](https://hermodlabs.com/). The site's typography, colors and spacing develop the same visual identity. `hermod-gg-composition.png` and `hermod-gg-contribution.png` are actual [Hermod.gg](https://hermod.gg/) product captures; champion imagery within them belongs to Riot Games.
 
-The homepage shipment example and shipment landing page use the native registration comparison selected by `src/_data/articleUI.json`. They lead into the same Marketplace business story. The homepage hero plays the supplied shipment recording from the URL in `src/_data/videoLocations.json`; its extracted poster and English captions remain under `assets/videos/`.
+The homepage and *Introducing Decision Lab Chat* play the Hermod Labs film *One timecard. Three payments.* via `src/_data/videoLocations.json`. The original poster and English WebVTT file in `videos/decision-lab-chat*` accompany the matching MP4 from `shift-rescue/build/homepage/` (SHA-256 `ee1c0346a5823272adb98946ace76c4baa36b31a130b1da8e84dbf2e9b502872`). The film supplies the fictional Oak Room hours, payouts and recalculated shares. The application logo in `pages/decision-lab-chat.svg` comes from `shift-rescue/public/icons/decision-lab-chat.svg`.
+
+The launch post’s second example, *Can you wait until noon?*, uses `chatShiftCoverage` from the same URL configuration. Its poster and captions in `videos/decision-lab-chat-noon*` come from `shift-rescue/build/homepage/decision-lab-chat-can-you-wait-until-noon.*` (MP4 SHA-256 `e03aa271fb53484f80b0c6c993cc3ba0a384fe326659fabbb8e79b200dd0216c`). The main scheduling example derives an 11:55 a.m. reply deadline from 12:15 p.m. publication and 20 minutes to arrange cover.
+
+The two application cards reuse the funding result selected by `src/_data/growthUI.json` and the Hermod.gg team composition capture. The shipment landing page still uses the registration comparison selected by `src/_data/articleUI.json`.
 
 The Marketplace announcement introduces collection browsing with the unedited public-app grid in `blog/marketplace/introduction-2026-11-23/marketplace-collections.png`. Its independent receipt retains the published build manifest, catalog, inspected Order fulfillment collection and exact screenshot bytes. The existing shipment and gifting comparison keeps its own capture records. `src/_data/marketplaceIntro.json` selects the browsing image; no older screenshot or receipt was relabeled.
 

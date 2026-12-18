@@ -89,14 +89,18 @@
   color: inherit;
 }
 
-.reader__prose a {
+.reader__prose a:not(.button) {
   text-decoration: underline;
   text-decoration-color: #bcaad8;
   text-underline-offset: 4px;
 }
 
-.reader__prose a:hover {
+.reader__prose a:not(.button):hover {
   color: var(--accent);
+}
+
+.reader__prose .button {
+  font-family: var(--reader-ui-font);
 }
 
 .reader__content h2 {

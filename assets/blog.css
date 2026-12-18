@@ -162,8 +162,22 @@
   min-width: 580px;
 }
 
-.reader__prose .marketplace-parts table {
+.reader__prose .marketplace-parts table,
+.reader__prose .chat-shares table {
   min-width: 0;
+}
+
+.chat-shares :is(th:not(:first-child), td) {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.chat-shares tfoot {
+  font-weight: 600;
+}
+
+.reader__content .chat-demo {
+  margin-block: 32px;
 }
 
 .payout-partitions tbody tr:first-child {
@@ -179,6 +193,11 @@
 }
 
 @media (max-width: 650px) {
+  .reader__prose .chat-shares :is(th, td) {
+    padding: 12px 4px;
+    font-size: 13px;
+  }
+
   .blog-editorial {
     margin-top: 30px;
   }

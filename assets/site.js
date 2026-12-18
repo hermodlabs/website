@@ -1,10 +1,11 @@
 // Classic scripts keep runtime configuration available on file:// previews too.
-const decisionLabLocation = window.HERMOD_FEATURE_FLAGS?.decisionLabUrl;
-document.querySelectorAll('[data-decision-lab-link]').forEach((link) => {
-  if (typeof decisionLabLocation !== 'string' || !decisionLabLocation.trim()) return;
+document.querySelectorAll('[data-decision-lab-chat-link], [data-decision-lab-link]').forEach((link) => {
+  const appKey = link.hasAttribute('data-decision-lab-chat-link') ? 'decisionLabChatUrl' : 'decisionLabUrl';
+  const appLocation = window.HERMOD_FEATURE_FLAGS?.[appKey];
+  if (typeof appLocation !== 'string' || !appLocation.trim()) return;
   try {
     const siteRoot = new URL(link.dataset.siteRoot, document.baseURI);
-    const location = decisionLabLocation.trim();
+    const location = appLocation.trim();
     // Resolve site-relative paths within the deployment, including subpaths.
     const target = new URL(location.startsWith('/') && !location.startsWith('//') ? `.${location}` : location, siteRoot);
     if (!['https:', 'http:'].includes(target.protocol)

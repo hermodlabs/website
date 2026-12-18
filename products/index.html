@@ -15,14 +15,14 @@
 
 
   <title>Products | Hermod Labs</title>
-  <meta name="description" content="Build decision assessments into your application with the Decision Lab CLI and SDK. See how the tools fit and bring a real use case to the developer beta.">
+  <meta name="description" content="Check a staffing decision in your own words with Decision Lab Chat. Explore Decision Lab UI, Hermod.gg and the Decision Lab CLI and SDK.">
 
 
   <link rel="canonical" href="https://hermodlabs.com/products/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Hermod Labs">
   <meta property="og:title" content="Products | Hermod Labs">
-  <meta property="og:description" content="Build decision assessments into your application with the Decision Lab CLI and SDK. See how the tools fit and bring a real use case to the developer beta.">
+  <meta property="og:description" content="Check a staffing decision in your own words with Decision Lab Chat. Explore Decision Lab UI, Hermod.gg and the Decision Lab CLI and SDK.">
   <meta property="og:url" content="https://hermodlabs.com/products/">
   <meta property="og:image" content="https://hermodlabs.com/assets/hermod-wordmark.jpeg">
 
@@ -59,7 +59,7 @@
   <circle cx="9" cy="8" r="3"/>
   <path d="M3 20v-2a6 6 0 0 1 12 0v2M16 5a3 3 0 0 1 0 6m1 3a4 4 0 0 1 4 4v2"/>
 </svg><span>Professional Services</span></a>
-    <a class="site-nav__link button site-nav__cta" data-decision-lab-link data-site-root="../index.html" hidden><span>Try Decision Lab free</span><svg class="site-nav__icon site-nav__icon--launch" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <a class="site-nav__link button site-nav__cta" data-decision-lab-chat-link data-site-root="../index.html" hidden><span>Try Decision Lab Chat</span><svg class="site-nav__icon site-nav__icon--launch" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
   <path d="M8 5h11v11M19 5 5 19"/>
 </svg></a>
   </nav>
@@ -73,15 +73,19 @@
 
     <p class="eyebrow">Products</p>
 
-    <h1 class="page-hero__title" id="products-heading">Build decision assessments<br><em>into your application.</em></h1>
-    <p class="page-hero__lead">Run configured assessments with the Decision Lab CLI and SDK, then bring the findings into your own scripts and interfaces.</p>
+    <h1 class="page-hero__title" id="products-heading">Decision Lab Chat</h1>
+    <p class="page-hero__lead">Describe a staffing problem in your own words. Check a schedule for conflicts or ask why someone’s share of the tips changed. Review and confirm a shift correction before it changes the record.</p>
+
+    <div class="o-actions">
+<a class="button" data-decision-lab-chat-link data-site-root="../index.html" hidden>Try Decision Lab Chat</a><a class="text-link" href="../blog/introducing-decision-lab-chat/index.html">Read the introduction</a>
+    </div>
 
 
 
   </div>
 
   <figure class="page-hero__cover">
-    <img class="page-hero__cover-image" src="../assets/pages/products.svg" alt="A terminal window and a reusable code module connected to a shared decision model." width="960" height="720" decoding="async">
+    <img class="page-hero__cover-image" src="../assets/pages/decision-lab-chat.svg" alt="The Decision Lab Chat logo shows three connected points inside a speech bubble." width="512" height="512" decoding="async">
   </figure>
 
 </header>
@@ -90,10 +94,44 @@
 
 
 
-<section class="section o-container product-examples" aria-labelledby="product-integration-heading">
 
-<h2 id="product-integration-heading">Your model.<br><em>Calculated findings.</em></h2>
-  <p class="product-examples__intro">Your team defines and tests the domain model and assessment requirements, supplies case facts, and builds the interface. Decision Lab runs that configured assessment and returns findings and report data for people to review. New requirements may require model changes; approvals and operating actions remain with your team.</p>
+<section class="section o-container other-tools" aria-labelledby="other-tools-heading">
+
+<h2 id="other-tools-heading">Other tools from Hermod Labs</h2>
+  <div class="other-tools__grid">
+<article class="offer-card offer-card--product" id="decision-lab-ui" aria-labelledby="decision-lab-ui-heading">
+
+
+  <h3 class="offer-card__title" id="decision-lab-ui-heading"><span>Decision Lab UI</span></h3>
+
+  <p>Explore structured decision assessments, compare alternatives and inspect the findings behind each result.</p>
+<figure class="other-tools__preview" data-visual-role="evidence">
+      <img src="../assets/use-cases/growth-commitment/current-ui/funding-focused.png" width="787" height="233" loading="lazy" decoding="async" alt="The focused answer for the medium prepaid campaign with 140 available hours says it meets every declared requirement, retains $8,000 cash headroom and 40 delivery hours.">
+      <figcaption>A campaign meets its cash and delivery requirements.</figcaption>
+    </figure>
+    <a class="text-link" data-decision-lab-link data-site-root="../index.html" hidden>Open Decision Lab UI <span aria-hidden="true">→</span></a>
+</article>
+<article class="offer-card offer-card--product" id="products-application-example" aria-labelledby="products-application-heading">
+
+
+  <h3 class="offer-card__title" id="products-application-heading"><span>Hermod.gg</span></h3>
+
+  <p>Explore League of Legends team compositions and examine how individual champion selections affect the team.</p>
+<figure class="other-tools__preview" data-visual-role="evidence">
+      <img src="../assets/hermod-gg-composition.png" width="2836" height="776" loading="lazy" decoding="async" alt="Hermod.gg team composition view showing five champion picks on each side.">
+      <figcaption>Five picks per team. Champion imagery © Riot Games.</figcaption>
+    </figure>
+    <a class="text-link" href="https://hermod.gg/">Explore Hermod.gg <span aria-hidden="true">→</span></a>
+</article>
+  </div>
+
+</section>
+
+
+<section class="section o-container product-examples" id="developer-tools" aria-labelledby="product-integration-heading">
+
+<h2 id="product-integration-heading">Build with the Decision Lab <em>CLI and SDK</em></h2>
+  <p class="product-examples__intro">Your team defines and tests the domain model and assessment requirements, supplies case facts, and builds the interface. Decision Lab runs the assessment and returns findings and report data for people to review. New requirements may require model changes. Your team handles approvals and operational decisions.</p>
   <div class="product-grid">
 <article class="offer-card offer-card--product" id="decision-lab-cli" aria-labelledby="cli-heading">
 
@@ -167,14 +205,6 @@ try {
       <a class="text-link" href="../videos/evaluation-campaign-sdk-report/index.html">Watch the SDK walkthrough</a>
 </article>
   </div>
-  <aside class="application-proof product-examples__proof" id="products-application-example" aria-labelledby="products-application-heading">
-    <h2 id="products-application-heading">Built with Decision Lab: Hermod.gg</h2>
-    <p>Our League of Legends team-composition application turns a domain model into a purpose-built interface. <a class="text-link" href="https://hermod.gg/">Explore Hermod.gg</a>.</p>
-    <figure class="application-proof__figure" data-visual-role="evidence">
-      <img src="../assets/hermod-gg-composition.png" width="2836" height="776" loading="lazy" decoding="async" alt="Hermod.gg team composition view showing five champion picks on each side.">
-      <figcaption>Team composition in Hermod.gg, built using Decision Lab. Champion imagery © Riot Games.</figcaption>
-    </figure>
-  </aside>
 
 </section>
 
